@@ -7,7 +7,7 @@
 <title>Five Stars Wanted – Privacy Policy</title>
 <!--
   Polityka prywatności Five Stars Wanted – 6 języków w jednym pliku.
-  1. Uzupełnij dane w obiekcie CONFIG na dole pliku (jedno miejsce dla wszystkich języków).
+  1. Wygenerowano skryptem Narzedzia/sklep/polityka.py – zmiany wprowadzaj tam.
   2. Adres: https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html
   3. Gra otwiera adres z parametrem ?lang=pl|en|de|fr|es|pt, więc gracz od razu widzi swój język.
   Strona nie ładuje żadnych zewnętrznych czcionek, skryptów ani ciasteczek.
@@ -84,7 +84,7 @@
   h3 { font-size: 18px; margin: 26px 0 8px; }
   p, ul, ol { margin: 0 0 14px; max-width: 72ch; }
   li { margin-bottom: 6px; }
-  a { color: var(--cyan); text-underline-offset: 3px; }
+  a { color: var(--cyan); text-underline-offset: 3px; overflow-wrap: anywhere; }
   .lead { font-size: 18px; }
   .path { font-weight: 600; white-space: nowrap; }
   .fill { font-weight: 600; }
@@ -127,1032 +127,527 @@
 <main>
 <article data-lang="pl" lang="pl">
 <h1 class="display">Polityka prywatności</h1>
-<p class="meta">Five Stars Wanted · obowiązuje od <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">Ta polityka wyjaśnia, jakie dane przetwarza gra mobilna Five Stars Wanted na Androida, w jakim celu i jakie prawa Ci przysługują. Dotyczy całej gry, wszystkich dzielnic, trybów i aktualizacji, a także strony gry w Google Play.</p>
-
+<p class="meta">Five Stars Wanted · obowiązuje od <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">Ta polityka wyjaśnia, jakie dane przetwarza gra mobilna Five Stars Wanted na Androida, kto je przetwarza i jakie prawa Ci przysługują.</p>
 <h2 class="display"><span class="n">1</span>Najważniejsze w skrócie</h2>
 <ul class="summary">
-<li><strong>Nie zakładasz u nas konta.</strong> Gra nie prosi o imię, adres e-mail ani numer telefonu. Postęp i ustawienia (np. język) zapisują się na Twoim urządzeniu, a jeśli zalogujesz się do Google Play Games, także w chmurze Google.</li>
-<li><strong>Reklamy finansują grę.</strong> Do wyświetlania reklam używamy identyfikatora reklamowego urządzenia i podstawowych danych o urządzeniu. Reklamy spersonalizowane pokazujemy tylko za Twoją zgodą.</li>
-<li><strong>Analityka i raporty o błędach</strong> pomagają nam poprawiać grę. Dotyczą sposobu grania i działania aplikacji, nie Twojej tożsamości.</li>
-<li><strong>Płatności obsługuje Google Play.</strong> Nie widzimy numeru Twojej karty ani danych płatniczych.</li>
-<li><strong>Nie sprzedajemy Twoich danych</strong> i nie używamy ich do niczego poza działaniem gry, reklamami i jej ulepszaniem.</li>
-<li><strong>Zgodę zmienisz w każdej chwili</strong> w grze: <span class="path">Telefon › Ustawienia › Prywatność i reklamy</span>.</li>
-<li><strong>Gra nie jest przeznaczona dla dzieci poniżej 13 lat.</strong> Osoby poniżej 16 lat widzą wyłącznie reklamy niespersonalizowane.</li>
-<li><strong>Nie mamy dostępu</strong> do Twojej lokalizacji GPS, kontaktów, zdjęć, aparatu ani mikrofonu.</li>
+<li><strong>Nie zakładasz konta</strong> i nie podajesz nam żadnych danych. Gra nie prosi o imię, e-mail ani numer telefonu.</li>
+<li><strong>Postęp i ustawienia zapisują się tylko na Twoim urządzeniu.</strong> Nie mamy serwerów i gra nie wysyła nam żadnych danych ani statystyk.</li>
+<li><strong>Reklamy wyświetla Google AdMob.</strong> To jedyna zewnętrzna usługa w grze. Reklamy spersonalizowane pojawiają się tylko za Twoją zgodą.</li>
+<li><strong>Zgodę zmienisz w każdej chwili</strong> w grze: <span class="path">Ustawienia › Prywatność › Prywatność i reklamy</span>.</li>
+<li><strong>Gra nie jest skierowana do dzieci poniżej 13 lat.</strong> Osoby poniżej 16 lat widzą wyłącznie reklamy niespersonalizowane.</li>
+<li><strong>Nie sprzedajemy danych</strong>. Gra nie ma zakupów, logowania ani dostępu do lokalizacji, kontaktów, zdjęć, aparatu czy mikrofonu.</li>
 </ul>
-
 <h2 class="display"><span class="n">2</span>Administrator danych i kontakt</h2>
-<p>Administratorem danych osobowych jest <span class="fill" data-fill="company"></span>, wydawca gry Five Stars Wanted (dalej: „my”).</p>
-<p>W sprawach prywatności napisz na adres <a class="fill" data-fill="email" data-mail></a>. Odpowiadamy w ciągu 30 dni, a w złożonych sprawach informujemy, jeśli potrzebujemy więcej czasu. Nie wyznaczyliśmy inspektora ochrony danych, bo przy naszej skali działalności nie wymagają tego przepisy.</p>
-<p>Dane przetwarzają również nasi dostawcy (np. Google, sieci reklamowe). Część z nich działa jako nasi podmiotowi przetwarzający, a część, zwłaszcza sieci reklamowe przy reklamach spersonalizowanych, jako odrębni administratorzy na podstawie własnych polityk prywatności (sekcja 9).</p>
-
-<h2 class="display"><span class="n">3</span>Jakie dane przetwarzamy i dlaczego</h2>
-<p>Przetwarzamy tylko dane potrzebne do działania gry, reklam, zakupów i ulepszania gry. Podstawy prawne wynikają z art. 6 ust. 1 RODO.</p>
+<p>Grę wydaje i za przetwarzanie danych w grze odpowiada <strong>Krystian Szydłowski</strong> (dalej: „my”).</p>
+<p>W sprawach prywatności napisz na <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. Odpowiadamy w ciągu 30 dni.</p>
+<p>Dane związane z reklamami przetwarza Google (sekcja 4). Przy reklamach spersonalizowanych Google działa jako odrębny administrator na podstawie własnej polityki prywatności.</p>
+<h2 class="display"><span class="n">3</span>Dane zapisywane przez samą grę</h2>
+<p>Gra zapisuje na Twoim urządzeniu tylko to, czego potrzebuje do działania. <strong>Te dane nie opuszczają telefonu</strong> – nie mamy do nich dostępu.</p>
 <div class="scroll"><table>
-<thead><tr><th>Dane</th><th>Cel</th><th>Podstawa prawna</th><th>Źródło</th></tr></thead>
+<thead><tr><th>Dane</th><th>Po co</th></tr></thead>
 <tbody>
-<tr><td>Postęp gry (misje, gotówka, auta) i ustawienia (język, sterowanie, głośność)</td><td>Zapis i wczytanie gry</td><td>Wykonanie umowy (lit. b)</td><td>Gra, zapis na urządzeniu</td></tr>
-<tr><td>Identyfikator gracza Play Games, pseudonim, awatar, zapis w chmurze, wyniki</td><td>Zapis w chmurze, rankingi, osiągnięcia</td><td>Wykonanie umowy (lit. b)</td><td>Google Play Games, jeśli się zalogujesz</td></tr>
-<tr><td>Identyfikator reklamowy (AAID), adres IP, model urządzenia, system, język, przybliżony kraj</td><td>Wyświetlanie reklam, limit wyświetleń, ochrona przed oszustwami reklamowymi</td><td>Zgoda (lit. a) dla reklam spersonalizowanych; prawnie uzasadniony interes (lit. f) dla reklam niespersonalizowanych i ochrony przed oszustwami</td><td>Urządzenie, SDK reklamowe</td></tr>
-<tr><td>Informacje o wyświetlonych i obejrzanych reklamach</td><td>Przyznanie nagrody, dzienne limity reklam</td><td>Wykonanie umowy (lit. b)</td><td>Gra, SDK reklamowe</td></tr>
-<tr><td>Ciąg zgody (TCF) i ustawienia prywatności</td><td>Zapamiętanie Twoich wyborów</td><td>Obowiązek prawny (lit. c)</td><td>Okno zgody w grze</td></tr>
-<tr><td>Przedział wieku (nie zapisujemy daty urodzenia)</td><td>Dobór rodzaju reklam do wieku</td><td>Obowiązek prawny (lit. c)</td><td>Pytanie przy pierwszym uruchomieniu</td></tr>
-<tr><td>Identyfikator zakupu, produkt, cena, waluta, status, token zakupu</td><td>Przyznanie zakupionych przedmiotów, przywracanie zakupów, rozliczenia</td><td>Wykonanie umowy (lit. b); obowiązek prawny (lit. c) dla dokumentów księgowych</td><td>Google Play</td></tr>
-<tr><td>Identyfikator instalacji aplikacji, zdarzenia w grze (np. ukończona misja, długość sesji), model urządzenia, wersja gry</td><td>Statystyki, wykrywanie zbyt trudnych misji, balans ekonomii</td><td>Prawnie uzasadniony interes (lit. f) – ulepszanie gry</td><td>Firebase Analytics</td></tr>
-<tr><td>Raporty o awariach: stan aplikacji, model urządzenia, system, ślad błędu</td><td>Naprawianie błędów</td><td>Prawnie uzasadniony interes (lit. f)</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Wynik weryfikacji integralności urządzenia i aplikacji</td><td>Ochrona przed oszustwami i zmodyfikowanymi wersjami gry</td><td>Prawnie uzasadniony interes (lit. f)</td><td>Google Play Integrity</td></tr>
-<tr><td>Adres e-mail i treść wiadomości</td><td>Odpowiedź na zgłoszenie</td><td>Prawnie uzasadniony interes (lit. f)</td><td>Ty, gdy do nas piszesz</td></tr>
+<tr><td>Postęp gry (misje, gotówka, auta, broń) i ustawienia (język, sterowanie, grafika, głośność)</td><td>Zapis i wczytanie gry</td></tr>
+<tr><td>Przedział wieku wybrany przy pierwszym uruchomieniu (bez daty urodzenia)</td><td>Dobór rodzaju reklam do wieku</td></tr>
+<tr><td>Liczniki obejrzanych reklam i czas ostatniej reklamy</td><td>Nagrody za reklamy i limity, żeby reklam nie było za dużo</td></tr>
+<tr><td>Losowy identyfikator instalacji</td><td>Wewnętrzne działanie gry; nie jest nigdzie wysyłany</td></tr>
 </tbody></table></div>
-<p>Nie przetwarzamy szczególnych kategorii danych (np. o zdrowiu czy poglądach), nie zbieramy dokładnej lokalizacji i nie łączymy danych z gry z danymi z innych źródeł w celu ustalenia Twojej tożsamości.</p>
-<p>Nie podejmujemy wobec Ciebie decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, które wywołują skutki prawne. Dobór reklam przez sieci reklamowe jest profilowaniem, ale odbywa się tylko za Twoją zgodą i możesz ją wycofać.</p>
-
-<h2 class="display"><span class="n">4</span>Reklamy i zgody</h2>
-<p>Gra jest darmowa, a utrzymują ją reklamy. Pokazujemy reklamy z nagrodą (oglądasz je dobrowolnie, np. żeby podwoić nagrodę za misję), reklamy pełnoekranowe w przerwach między misjami oraz, w przyszłych wersjach, reklamy na billboardach w świecie gry. W trakcie akcji nie wyświetlamy reklam.</p>
-<h3>Okno zgody</h3>
-<p>Przy pierwszym uruchomieniu w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii pokazujemy okno zgody od Google (User Messaging Platform), zgodne ze standardem IAB Transparency &amp; Consent Framework. Decydujesz w nim, czy zgadzasz się na reklamy spersonalizowane i na przetwarzanie danych przez poszczególnych partnerów reklamowych. Możesz też odmówić. Gra działa wtedy tak samo, a reklamy są niespersonalizowane.</p>
-<h3>Reklamy spersonalizowane i niespersonalizowane</h3>
+<p>Dane usuniesz w grze (<span class="path">Ustawienia › Prywatność › Zacznij od nowa</span>), czyszcząc dane aplikacji w ustawieniach Androida albo odinstalowując grę. Twój wybór dotyczący zgody na reklamy zapisuje na urządzeniu również Google (sekcja 4).</p>
+<h2 class="display"><span class="n">4</span>Reklamy (Google AdMob)</h2>
+<p>Grę finansują reklamy: pełnoekranowe (najwyżej co kilka minut, nigdy w trakcie akcji) oraz reklamy z nagrodą, które oglądasz tylko wtedy, gdy sam wybierzesz nagrodę. Reklamy dostarcza <strong>Google AdMob</strong> (Google Ireland Limited, a poza Europą Google LLC) za pomocą Google Mobile Ads SDK.</p>
+<h3>Jakie dane zbiera Google</h3>
 <ul>
-<li><strong>Spersonalizowane</strong> (tylko za zgodą): sieci reklamowe dobierają reklamy na podstawie identyfikatora reklamowego i Twojej aktywności w różnych aplikacjach.</li>
-<li><strong>Niespersonalizowane</strong>: dobór reklam opiera się na kontekście, np. kraju, języku i typie urządzenia. Nawet przy tych reklamach sieci używają identyfikatorów, by ograniczyć liczbę wyświetleń, zapobiegać oszustwom i rozliczać wyświetlenia.</li>
+<li>identyfikator reklamowy urządzenia i identyfikator zestawu aplikacji (App Set ID),</li>
+<li>adres IP i przybliżona lokalizacja (kraj, region) wyliczona z adresu IP,</li>
+<li>informacje o urządzeniu i systemie: model, wersja Androida, język, rodzaj połączenia,</li>
+<li>interakcje z reklamami: wyświetlenia, kliknięcia, obejrzenie do końca,</li>
+<li>dane diagnostyczne działania SDK (np. awarie i wydajność).</li>
 </ul>
-<h3>Jak zmienić decyzję</h3>
+<p>Cele: wyświetlanie i mierzenie reklam, ograniczanie liczby powtórzeń, wykrywanie oszustw reklamowych, a przy Twojej zgodzie – dopasowanie reklam do zainteresowań. Dane są szyfrowane podczas przesyłania.</p>
+<h3>Zgoda (Europa, Wielka Brytania, Szwajcaria)</h3>
+<p>Przy pierwszym uruchomieniu gra pokazuje okno zgody Google (certyfikowana platforma zgody zgodna z IAB TCF). Możesz:</p>
 <ul>
-<li>W grze: <span class="path">Telefon › Ustawienia › Prywatność i reklamy</span> – ponownie otwiera okno zgody.</li>
-<li>W Androidzie: <span class="path">Ustawienia › Prywatność › Reklamy</span> (nazwy zależą od producenta telefonu) – możesz zresetować lub usunąć identyfikator reklamowy. Po usunięciu sieci reklamowe go nie otrzymują.</li>
+<li><strong>zgodzić się</strong> – zobaczysz reklamy spersonalizowane (podstawa: zgoda, art. 6 ust. 1 lit. a RODO),</li>
+<li><strong>nie zgodzić się lub wybrać tylko część celów</strong> – zobaczysz reklamy niespersonalizowane, dobierane na podstawie kontekstu (np. kraju i języka). Nawet wtedy Google używa danych do zliczania wyświetleń, limitów i ochrony przed oszustwami (podstawa: prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO).</li>
 </ul>
-<h3>Ile reklam pokazujemy</h3>
-<p>Maksymalnie 20 reklam z nagrodą i 8 pełnoekranowych dziennie, z przerwami między nimi. Te liczniki zapisujemy wyłącznie na Twoim urządzeniu. Opcja „Bez reklam” wyłącza reklamy pełnoekranowe i banery, a reklamy z nagrodą pozostają dobrowolne.</p>
-<p>Nie odpowiadamy za treść stron, na które prowadzą reklamy. Po kliknięciu reklamy obowiązuje polityka prywatności reklamodawcy.</p>
-
-<h2 class="display"><span class="n">5</span>Zakupy w grze i subskrypcje</h2>
-<p>W grze możesz kupić m.in. opcję „Bez reklam”, pakiety żetonów i aut, przepustkę sezonową oraz subskrypcję VIP. Wszystkie płatności obsługuje Google Play zgodnie z <a href="https://policies.google.com/privacy?hl=pl" rel="noopener">Polityką prywatności Google</a>. Nie otrzymujemy numeru karty, danych konta bankowego ani adresu rozliczeniowego.</p>
-<p>Od Google Play otrzymujemy identyfikator zamówienia, kupiony produkt, cenę, walutę, status płatności i token zakupu. Token sprawdzamy na naszym serwerze (Google Firebase), zanim przyznamy przedmioty, żeby zapobiec oszustwom. Dzięki temu możemy też przywrócić zakupy po ponownej instalacji gry.</p>
-<p>Subskrypcją zarządzasz w aplikacji Google Play: <span class="path">Profil › Płatności i subskrypcje › Subskrypcje</span>. Zwroty płatności rozpatruje Google Play zgodnie ze swoimi zasadami, a w sprawach przedmiotów w grze możesz pisać do nas.</p>
-<p>W grze nie ma skrzynek losowych za prawdziwe pieniądze.</p>
-
-<h2 class="display"><span class="n">6</span>Analityka, raporty o błędach i ochrona przed oszustwami</h2>
-<p><strong>Firebase Analytics (Google)</strong> pokazuje nam, jak gracze korzystają z gry: które misje są zbyt trudne, gdzie gracze kończą grę, ile trwa sesja, z których miejsc reklam korzystają. Dane są powiązane z losowym identyfikatorem instalacji aplikacji, a nie z Twoim imieniem czy adresem e-mail. Funkcje Google Signals i udostępnianie danych do celów reklamowych Google mamy wyłączone.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> wysyła nam raport, gdy gra się zawiesi lub zamknie z błędem: ślad błędu, model urządzenia, wersję systemu i gry oraz stan aplikacji w chwili awarii.</p>
-<p><strong>Firebase Remote Config (Google)</strong> pozwala nam zmieniać parametry gry, np. nagrody czy limity reklam, bez wydawania nowej wersji. Korzysta z identyfikatora instalacji aplikacji.</p>
-<p><strong>Google Play Integrity</strong> sprawdza, czy gra pochodzi z Google Play i działa na niezmodyfikowanym urządzeniu. Chroni to uczciwych graczy przed oszustami i nas przed nadużyciami przy zakupach.</p>
-<p>Analitykę i raporty o błędach opieramy na prawnie uzasadnionym interesie (ulepszanie i bezpieczeństwo gry). Możesz się sprzeciwić w <span class="path">Telefon › Ustawienia › Statystyki gry</span> – wtedy wyłączamy Firebase Analytics na Twoim urządzeniu. Raporty o awariach pozostają włączone, bo bez nich nie naprawimy błędów, ale możesz zgłosić sprzeciw także wobec nich, pisząc do nas.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Games, zapis w chmurze, rankingi i udostępnianie</h2>
-<p>Logowanie do <strong>Google Play Games</strong> jest dobrowolne. Jeśli się zalogujesz, otrzymujemy Twój identyfikator gracza, pseudonim i awatar. Używamy ich do zapisu w chmurze (przeniesiesz postęp na nowy telefon), osiągnięć i rankingów w wyścigach. Twój pseudonim i wynik widzą inni gracze w rankingach. Widoczność profilu ustawiasz w aplikacji Google Play Games.</p>
-<p>Bez logowania postęp zapisuje się wyłącznie na Twoim urządzeniu i znika po odinstalowaniu gry.</p>
-<p>Zdjęcia i nagrania z misji z galerii w telefonie w grze udostępniasz przez standardowe menu Androida. Pliki trafiają tam, gdzie sam je wyślesz. My ich nie otrzymujemy.</p>
-<p>Gra nie ma czatu ani komunikacji między graczami.</p>
-
-<h2 class="display"><span class="n">8</span>Dzieci i wiek graczy</h2>
-<p>Five Stars Wanted to gra akcji z komiksową przemocą, przeznaczona dla osób od 13 lat i oznaczona w Google Play kategorią wiekową 12+. Nie kierujemy jej do dzieci i nie bierze udziału w programie Google Play dla rodzin.</p>
-<p>Przy pierwszym uruchomieniu pytamy o przedział wieku. Na urządzeniu zapisujemy tylko wynik, nie datę urodzenia.</p>
+<p>Wybór zmienisz lub wycofasz w każdej chwili: <span class="path">Ustawienia › Prywatność › Prywatność i reklamy</span>. Lista partnerów technologii reklamowych Google jest dostępna w oknie zgody.</p>
+<h3>Twoje narzędzia w Androidzie i u Google</h3>
+<p>W ustawieniach Androida (<span class="path">Ustawienia › Google › Reklamy</span> lub <span class="path">Prywatność › Reklamy</span>) możesz zresetować albo usunąć identyfikator reklamowy. Personalizacją reklam Google zarządzasz w <a href="https://myadcenter.google.com/">Moim Centrum Reklam</a>. Więcej o tym, jak Google używa danych z aplikacji partnerów: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>Grę pobierasz i aktualizujesz przez Google Play. Gra może sprawdzać w Google Play, czy jest dostępna nowsza wersja, i proponować aktualizację – obsługuje to w całości aplikacja Sklep Play. Google przetwarza przy tym dane zgodnie z <a href="https://policies.google.com/privacy">Polityką prywatności Google</a>.</p>
+<p>Google Play udostępnia nam w Konsoli Play wyłącznie zbiorcze statystyki (np. liczbę instalacji, oceny) oraz anonimowe raporty o awariach, jeśli w Androidzie masz włączone udostępnianie danych diagnostycznych. Nie pozwalają one ustalić, kim jesteś.</p>
+<h2 class="display"><span class="n">6</span>Dzieci i wiek graczy</h2>
+<p>Gra jest przeznaczona dla osób od 13 lat. Przy pierwszym uruchomieniu pytamy o przedział wieku, zanim uruchomimy reklamy:</p>
 <ul>
-<li><strong>16 lat i więcej:</strong> możesz wyrazić zgodę na reklamy spersonalizowane w oknie zgody.</li>
-<li><strong>13–15 lat:</strong> zgodnie z art. 8 RODO i polskim progiem 16 lat nie prosimy o zgodę na reklamy spersonalizowane. Wysyłamy do sieci reklamowych oznaczenie „poniżej wieku zgody”, więc widzisz tylko reklamy niespersonalizowane.</li>
-<li><strong>Poniżej 13 lat:</strong> informujemy, że gra nie jest przeznaczona dla tej grupy wiekowej. Jeśli gra mimo to jest używana, wysyłamy oznaczenie „dla dzieci”, wyświetlamy wyłącznie niespersonalizowane reklamy odpowiednie dla dzieci i wyłączamy statystyki gry.</li>
+<li><strong>poniżej 13 lat</strong> – żądania reklam są oznaczone jako skierowane do dzieci, reklamy są wyłącznie niespersonalizowane i odpowiednie dla dzieci,</li>
+<li><strong>13–15 lat</strong> – żądania reklam są oznaczone jako dotyczące osoby poniżej wieku zgody, reklamy są wyłącznie niespersonalizowane,</li>
+<li><strong>16 lat i więcej</strong> – reklamy zgodnie z wyborem w oknie zgody.</li>
 </ul>
-<p>Jeśli jesteś rodzicem lub opiekunem i uważasz, że Twoje dziecko przekazało nam dane, napisz do nas. Usuniemy je.</p>
-
-<h2 class="display"><span class="n">9</span>Odbiorcy danych i przekazywanie poza EOG</h2>
-<p>Dane przekazujemy wyłącznie podmiotom potrzebnym do działania gry. Nie sprzedajemy danych.</p>
-<div class="scroll"><table>
-<thead><tr><th>Odbiorca</th><th>Usługa</th><th>Rola</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublin, Irlandia)</td><td>Firebase Analytics, Crashlytics, Remote Config, serwer weryfikacji zakupów</td><td>Podmiot przetwarzający w naszym imieniu</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (płatności, Play Games, Play Integrity)</td><td>Odrębny administrator usług Google Play</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob i mediacja reklam</td><td>Przy reklamach niespersonalizowanych przetwarza w naszym imieniu, przy spersonalizowanych jako odrębny administrator</td></tr>
-<tr><td>Partnerzy reklamowi: AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Wyświetlanie reklam</td><td>Odrębni administratorzy, w zakresie Twojej zgody lub prawnie uzasadnionego interesu wskazanego w oknie zgody</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Obsługa korespondencji</td><td>Dostawca poczty e-mail</td></tr>
-<tr><td>Organy publiczne</td><td>Tylko gdy wymaga tego prawo</td><td>Odrębny administrator</td></tr>
-</tbody></table></div>
-<p>Aktualną listę partnerów reklamowych z odnośnikami do ich polityk prywatności zobaczysz w oknie zgody (<span class="path">Telefon › Ustawienia › Prywatność i reklamy</span>). Zasady Google dotyczące danych z aplikacji partnerów opisuje <a href="https://policies.google.com/technologies/partner-sites?hl=pl" rel="noopener">ta strona Google</a>, a Firebase – <a href="https://firebase.google.com/support/privacy" rel="noopener">strona prywatności Firebase</a>.</p>
-<p>Część odbiorców przetwarza dane poza Europejskim Obszarem Gospodarczym, głównie w Stanach Zjednoczonych. Przekazanie odbywa się na podstawie decyzji Komisji Europejskiej w sprawie EU-US Data Privacy Framework (w przypadku certyfikowanych firm, np. Google) albo standardowych klauzul umownych zatwierdzonych przez Komisję Europejską. Kopię zabezpieczeń otrzymasz, pisząc do nas.</p>
-
-<h2 class="display"><span class="n">10</span>Jak długo przechowujemy dane</h2>
-<div class="scroll"><table>
-<thead><tr><th>Dane</th><th>Okres</th></tr></thead>
-<tbody>
-<tr><td>Zapis gry i ustawienia na urządzeniu</td><td>Do odinstalowania gry lub usunięcia danych aplikacji</td></tr>
-<tr><td>Zapis w chmurze Play Games</td><td>Dopóki go nie usuniesz w Google Play Games lub nie poprosisz nas o usunięcie</td></tr>
-<tr><td>Zdarzenia Firebase Analytics</td><td>14 miesięcy, potem zostają tylko zbiorcze statystyki</td></tr>
-<tr><td>Raporty o awariach Crashlytics</td><td>90 dni, po czym Google zaczyna je usuwać</td></tr>
-<tr><td>Dane zakupów</td><td>Przez okres wymagany przepisami podatkowymi i księgowymi, zwykle 5 lat od końca roku, w którym nastąpił zakup</td></tr>
-<tr><td>Ustawienia zgody</td><td>Do ich zmiany lub odinstalowania gry</td></tr>
-<tr><td>Korespondencja z nami</td><td>2 lata od zakończenia sprawy</td></tr>
-<tr><td>Dane w sieciach reklamowych</td><td>Zgodnie z polityką prywatności każdej sieci</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Twoje prawa</h2>
-<p>Na podstawie RODO masz prawo do:</p>
+<p>Treści reklam ograniczamy do kategorii odpowiednich dla nastolatków. Jeśli jesteś rodzicem i masz pytania, napisz do nas.</p>
+<h2 class="display"><span class="n">7</span>Odbiorcy danych i przekazywanie poza EOG</h2>
+<p>Jedynym odbiorcą danych z gry jest Google (Google Ireland Limited oraz Google LLC z USA) w zakresie opisanym w sekcjach 4 i 5. Google może przekazywać dane poza Europejski Obszar Gospodarczy, w tym do USA, na podstawie decyzji Komisji Europejskiej w sprawie EU-US Data Privacy Framework oraz standardowych klauzul umownych.</p>
+<p>Dane możemy też udostępnić organom publicznym, jeśli wymaga tego prawo.</p>
+<h2 class="display"><span class="n">8</span>Jak długo przechowujemy dane</h2>
 <ul>
-<li><strong>dostępu</strong> do swoich danych i otrzymania ich kopii,</li>
-<li><strong>sprostowania</strong> danych nieprawidłowych,</li>
-<li><strong>usunięcia</strong> danych („prawo do bycia zapomnianym”),</li>
-<li><strong>ograniczenia</strong> przetwarzania,</li>
-<li><strong>przenoszenia</strong> danych, które przetwarzamy na podstawie umowy lub zgody,</li>
-<li><strong>sprzeciwu</strong> wobec przetwarzania opartego na prawnie uzasadnionym interesie, w tym analityki,</li>
-<li><strong>wycofania zgody</strong> w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania przed jej wycofaniem.</li>
+<li>dane gry na urządzeniu – do czasu zresetowania postępu, wyczyszczenia danych aplikacji lub odinstalowania gry,</li>
+<li>dane reklamowe – przez Google zgodnie z jego zasadami przechowywania danych,</li>
+<li>korespondencja z nami – do czasu załatwienia sprawy, nie dłużej niż 2 lata.</li>
 </ul>
-<p>Najprościej skorzystasz z praw w grze: zgodę zmienisz w <span class="path">Telefon › Ustawienia › Prywatność i reklamy</span>, a postęp na urządzeniu usuniesz opcją <span class="path">Zacznij od nowa</span> lub odinstalowując grę. W pozostałych sprawach napisz na <a class="fill" data-fill="email" data-mail></a>. Ponieważ nie znamy Twojego imienia ani e-maila z gry, możemy poprosić o identyfikator instalacji widoczny w <span class="path">Telefon › Ustawienia › Identyfikator instalacji</span> – tylko po to, by odnaleźć Twoje dane.</p>
-<p>Masz też prawo złożyć skargę do organu nadzorczego. W Polsce jest nim Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl" rel="noopener">uodo.gov.pl</a>. Możesz też zwrócić się do organu w kraju, w którym mieszkasz.</p>
-
-<h2 class="display"><span class="n">12</span>Uprawnienia aplikacji</h2>
-<div class="scroll"><table>
-<thead><tr><th>Uprawnienie</th><th>Po co</th></tr></thead>
-<tbody>
-<tr><td>Dostęp do internetu i stanu sieci</td><td>Reklamy, zakupy, zapis w chmurze, statystyki</td></tr>
-<tr><td>Identyfikator reklamowy (AD_ID) i uprawnienia reklamowe Androida (Privacy Sandbox) dodawane przez SDK reklam</td><td>Wyświetlanie i rozliczanie reklam</td></tr>
-<tr><td>Płatności Google Play (BILLING)</td><td>Zakupy w grze</td></tr>
-<tr><td>Wibracje</td><td>Wibracje przy zderzeniach (wyłączysz je w ustawieniach gry)</td></tr>
-</tbody></table></div>
-<p>Gra nie prosi o dostęp do lokalizacji, kontaktów, zdjęć i plików, aparatu ani mikrofonu.</p>
-
-<h2 class="display"><span class="n">13</span>Gracze spoza Unii Europejskiej</h2>
-<p>Te same zasady stosujemy do graczy na całym świecie.</p>
-<p><strong>Kalifornia i inne stany USA</strong> z przepisami o prywatności: nie sprzedajemy danych za pieniądze. Udostępnianie identyfikatora reklamowego sieciom reklamowym na potrzeby reklam spersonalizowanych może być w tych przepisach traktowane jako „sprzedaż” lub „udostępnianie” do reklamy behawioralnej. Zrezygnujesz z tego w <span class="path">Telefon › Ustawienia › Prywatność i reklamy</span> albo usuwając identyfikator reklamowy w ustawieniach Androida. Masz prawo dostępu do danych, ich usunięcia i sprostowania, a za skorzystanie z praw nie spotka Cię gorsze traktowanie.</p>
-<p><strong>Wielka Brytania:</strong> masz prawa wynikające z UK GDPR, odpowiadające prawom z sekcji 11, i możesz złożyć skargę do urzędu ICO.</p>
-<p><strong>Brazylia:</strong> dane przetwarzamy zgodnie z ustawą LGPD (Lei 13.709/2018) na podstawach odpowiadających opisanym w sekcji 3. Masz m.in. prawo do potwierdzenia przetwarzania, dostępu, poprawienia, anonimizacji lub usunięcia danych, przeniesienia, informacji o odbiorcach i wycofania zgody. Skargę złożysz do urzędu ANPD.</p>
-
-<h2 class="display"><span class="n">14</span>Bezpieczeństwo, zmiany, wersje językowe i kontakt</h2>
-<p>Zapis gry na urządzeniu jest zaszyfrowany i chroniony sumą kontrolną. Połączenia z naszymi dostawcami są szyfrowane (HTTPS). Dostęp do konsol Firebase, AdMob i Google Play mają tylko upoważnione osoby, chronione uwierzytelnianiem dwuskładnikowym.</p>
-<p>Politykę możemy aktualizować, np. gdy dodamy nową funkcję lub partnera reklamowego. Aktualna wersja jest zawsze dostępna pod adresem <a class="fill" data-fill="policyUrl" data-link></a> i w grze w <span class="path">Telefon › Ustawienia › Prywatność i reklamy</span>. O istotnych zmianach poinformujemy w grze, a jeśli zmiana wymaga Twojej zgody, poprosimy o nią ponownie.</p>
-<p>Polityka jest dostępna po polsku, angielsku, niemiecku, francusku, hiszpańsku i portugalsku. W razie rozbieżności między wersjami rozstrzyga wersja polska.</p>
-<p>Kontakt: <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Twoje prawa</h2>
+<p>Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia, sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie oraz wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie).</p>
+<p>Ponieważ dane gry są tylko na Twoim urządzeniu, najszybciej usuniesz je sam (sekcja 3). W sprawie danych reklamowych użyj ustawień zgody w grze, ustawień Androida i narzędzi Google (sekcja 4). Możesz też napisać do nas.</p>
+<p>Masz prawo wnieść skargę do organu nadzorczego – w Polsce do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl) – albo do organu w kraju, w którym mieszkasz.</p>
+<h2 class="display"><span class="n">10</span>Uprawnienia aplikacji</h2>
+<p>Gra korzysta tylko z uprawnień potrzebnych do reklam i działania gry: dostęp do internetu i stanu sieci (wczytywanie reklam), identyfikator reklamowy (AD_ID, dodawany przez Google Mobile Ads SDK) oraz wibracje (efekty w grze, można je wyłączyć w ustawieniach). Gra nie prosi o lokalizację, kontakty, zdjęcia, pliki, aparat ani mikrofon.</p>
+<h2 class="display"><span class="n">11</span>Gracze spoza Unii Europejskiej</h2>
+<p>Wszystkie zasady z tej polityki stosujemy do graczy na całym świecie. Nie sprzedajemy danych osobowych i nie udostępniamy ich w zamian za wynagrodzenie. Mieszkańcy m.in. Kalifornii, Wielkiej Brytanii i Brazylii mogą korzystać z praw przewidzianych w lokalnych przepisach (np. CCPA/CPRA, UK GDPR, LGPD), pisząc do nas lub korzystając z narzędzi opisanych w sekcji 4. Poza Europą okno zgody może się nie pojawić – personalizację reklam wyłączysz wtedy w ustawieniach Androida.</p>
+<h2 class="display"><span class="n">12</span>Zmiany, wersje językowe i kontakt</h2>
+<p>Politykę możemy aktualizować, np. gdy dodamy do gry nowe funkcje lub usługi. Aktualna wersja jest zawsze pod adresem <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a>, a o istotnych zmianach poinformujemy w grze. Polityka jest dostępna w 6 językach; w razie rozbieżności rozstrzyga wersja polska.</p>
+<p>Kontakt: <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
+
 <article data-lang="en" lang="en">
 <h1 class="display">Privacy Policy</h1>
-<p class="meta">Five Stars Wanted · effective from <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">This policy explains what data the Android mobile game Five Stars Wanted processes, why, and what rights you have. It covers the whole game, all districts, modes and updates, as well as the game's page on Google Play.</p>
-
+<p class="meta">Five Stars Wanted · effective from <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">This policy explains what data the Five Stars Wanted mobile game for Android processes, who processes it and what rights you have.</p>
 <h2 class="display"><span class="n">1</span>The short version</h2>
 <ul class="summary">
-<li><strong>You don't create an account with us.</strong> The game never asks for your name, email address or phone number. Your progress and settings (such as language) are saved on your device and, if you sign in to Google Play Games, in Google's cloud.</li>
-<li><strong>Ads keep the game free.</strong> To show ads we use your device's advertising ID and basic device information. We show personalised ads only with your consent.</li>
-<li><strong>Analytics and crash reports</strong> help us improve the game. They are about how the game is played and how the app runs, not about who you are.</li>
-<li><strong>Google Play handles payments.</strong> We never see your card number or payment details.</li>
-<li><strong>We don't sell your data</strong> and only use it to run the game, show ads and improve the game.</li>
-<li><strong>You can change your consent at any time</strong> in the game: <span class="path">Phone › Settings › Privacy and ads</span>.</li>
-<li><strong>The game is not meant for children under 13.</strong> Players under 16 only see non-personalised ads.</li>
-<li><strong>We have no access</strong> to your GPS location, contacts, photos, camera or microphone.</li>
+<li><strong>You don't create an account</strong> and you don't give us any data. The game never asks for your name, email address or phone number.</li>
+<li><strong>Your progress and settings are saved only on your device.</strong> We have no servers, and the game sends us no data or statistics.</li>
+<li><strong>Ads are served by Google AdMob.</strong> It is the only third-party service in the game. Personalised ads are shown only with your consent.</li>
+<li><strong>You can change your consent at any time</strong> in the game: <span class="path">Settings › Privacy › Privacy and ads</span>.</li>
+<li><strong>The game is not directed at children under 13.</strong> Players under 16 only see non-personalised ads.</li>
+<li><strong>We don't sell data.</strong> The game has no purchases, no sign-in and no access to your location, contacts, photos, camera or microphone.</li>
 </ul>
-
-<h2 class="display"><span class="n">2</span>Who is responsible and how to contact us</h2>
-<p>The data controller is <span class="fill" data-fill="company"></span>, publisher of Five Stars Wanted ("we").</p>
-<p>For privacy matters, write to <a class="fill" data-fill="email" data-mail></a>. We reply within 30 days and let you know if a complex request needs more time. We have not appointed a data protection officer, as the law does not require one at our scale.</p>
-<p>Our providers (such as Google and ad networks) also process data. Some act as our processors; others, especially ad networks serving personalised ads, act as independent controllers under their own privacy policies (section 9).</p>
-
-<h2 class="display"><span class="n">3</span>What data we process and why</h2>
-<p>We only process data needed to run the game, show ads, handle purchases and improve the game. The legal bases come from Art. 6(1) of the GDPR.</p>
+<h2 class="display"><span class="n">2</span>Controller and contact</h2>
+<p>The game is published by <strong>Krystian Szydłowski</strong> ("we"), who is responsible for data processing in the game.</p>
+<p>For privacy matters, write to <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. We reply within 30 days.</p>
+<p>Ad-related data is processed by Google (section 4). For personalised ads, Google acts as a separate controller under its own privacy policy.</p>
+<h2 class="display"><span class="n">3</span>Data saved by the game itself</h2>
+<p>The game saves on your device only what it needs to work. <strong>This data never leaves your phone</strong> – we have no access to it.</p>
 <div class="scroll"><table>
-<thead><tr><th>Data</th><th>Purpose</th><th>Legal basis</th><th>Source</th></tr></thead>
+<thead><tr><th>Data</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Game progress (missions, cash, cars) and settings (language, controls, volume)</td><td>Saving and loading the game</td><td>Performance of a contract (b)</td><td>The game, saved on your device</td></tr>
-<tr><td>Play Games player ID, nickname, avatar, cloud save, scores</td><td>Cloud saves, leaderboards, achievements</td><td>Performance of a contract (b)</td><td>Google Play Games, if you sign in</td></tr>
-<tr><td>Advertising ID (AAID), IP address, device model, operating system, language, approximate country</td><td>Showing ads, frequency capping, ad fraud prevention</td><td>Consent (a) for personalised ads; legitimate interest (f) for non-personalised ads and fraud prevention</td><td>Your device, ad SDKs</td></tr>
-<tr><td>Information about ads shown and watched</td><td>Granting rewards, daily ad limits</td><td>Performance of a contract (b)</td><td>The game, ad SDKs</td></tr>
-<tr><td>Consent string (TCF) and privacy settings</td><td>Remembering your choices</td><td>Legal obligation (c)</td><td>In-game consent form</td></tr>
-<tr><td>Age range (we don't store your date of birth)</td><td>Choosing the right type of ads for your age</td><td>Legal obligation (c)</td><td>Question at first launch</td></tr>
-<tr><td>Order ID, product, price, currency, status, purchase token</td><td>Granting purchased items, restoring purchases, accounting</td><td>Performance of a contract (b); legal obligation (c) for accounting records</td><td>Google Play</td></tr>
-<tr><td>App installation ID, in-game events (e.g. mission completed, session length), device model, game version</td><td>Statistics, spotting missions that are too hard, balancing the economy</td><td>Legitimate interest (f) – improving the game</td><td>Firebase Analytics</td></tr>
-<tr><td>Crash reports: app state, device model, operating system, stack trace</td><td>Fixing bugs</td><td>Legitimate interest (f)</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Device and app integrity verdict</td><td>Protection against cheating and modified versions of the game</td><td>Legitimate interest (f)</td><td>Google Play Integrity</td></tr>
-<tr><td>Email address and message content</td><td>Answering your request</td><td>Legitimate interest (f)</td><td>You, when you write to us</td></tr>
+<tr><td>Game progress (missions, cash, cars, weapons) and settings (language, controls, graphics, volume)</td><td>Saving and loading the game</td></tr>
+<tr><td>Age range chosen at first launch (no date of birth)</td><td>Choosing the right type of ads for your age</td></tr>
+<tr><td>Counters of watched ads and the time of the last ad</td><td>Ad rewards and limits, so there aren't too many ads</td></tr>
+<tr><td>Random installation ID</td><td>Internal game logic; never sent anywhere</td></tr>
 </tbody></table></div>
-<p>We don't process special categories of data (such as health or beliefs), don't collect precise location, and don't combine game data with other sources to identify you.</p>
-<p>We don't make decisions about you based solely on automated processing that have legal effects. Ad selection by ad networks is profiling, but it only happens with your consent, which you can withdraw.</p>
-
-<h2 class="display"><span class="n">4</span>Ads and consent</h2>
-<p>The game is free and funded by ads. We show rewarded ads (which you choose to watch, e.g. to double a mission reward), interstitial ads between missions and, in future versions, ads on billboards in the game world. We never show ads during action.</p>
-<h3>Consent form</h3>
-<p>On first launch in the European Economic Area, the UK and Switzerland, we show Google's consent form (User Messaging Platform), which follows the IAB Transparency &amp; Consent Framework. There you decide whether you agree to personalised ads and to processing by individual ad partners. You can also say no. The game works exactly the same, and ads are non-personalised.</p>
-<h3>Personalised and non-personalised ads</h3>
+<p>You can delete this data in the game (<span class="path">Settings › Privacy › Start over</span>), by clearing the app's data in Android settings or by uninstalling the game. Google also stores your ad-consent choice on your device (section 4).</p>
+<h2 class="display"><span class="n">4</span>Ads (Google AdMob)</h2>
+<p>The game is funded by ads: interstitial ads (at most every few minutes, never during action) and rewarded ads, which you only watch when you choose a reward yourself. Ads are provided by <strong>Google AdMob</strong> (Google Ireland Limited; outside Europe, Google LLC) through the Google Mobile Ads SDK.</p>
+<h3>What data Google collects</h3>
 <ul>
-<li><strong>Personalised</strong> (only with consent): ad networks choose ads based on your advertising ID and your activity across apps.</li>
-<li><strong>Non-personalised</strong>: ads are chosen based on context, such as country, language and device type. Even then, networks use identifiers to cap frequency, prevent fraud and count impressions.</li>
+<li>the device's advertising ID and App Set ID,</li>
+<li>IP address and approximate location (country, region) derived from it,</li>
+<li>device and system information: model, Android version, language, connection type,</li>
+<li>ad interactions: impressions, clicks, completed views,</li>
+<li>SDK diagnostics (e.g. crashes and performance).</li>
 </ul>
-<h3>How to change your choice</h3>
+<p>Purposes: serving and measuring ads, frequency capping, detecting ad fraud and, with your consent, tailoring ads to your interests. Data is encrypted in transit.</p>
+<h3>Consent (Europe, UK, Switzerland)</h3>
+<p>At first launch the game shows Google's consent form (a certified consent management platform compliant with IAB TCF). You can:</p>
 <ul>
-<li>In the game: <span class="path">Phone › Settings › Privacy and ads</span> reopens the consent form.</li>
-<li>On Android: <span class="path">Settings › Privacy › Ads</span> (names vary by phone maker) lets you reset or delete your advertising ID. Once deleted, ad networks don't receive it.</li>
+<li><strong>consent</strong> – you'll see personalised ads (legal basis: consent, Art. 6(1)(a) GDPR),</li>
+<li><strong>refuse or choose only some purposes</strong> – you'll see non-personalised ads chosen from context (e.g. country and language). Even then Google uses data to count impressions, cap frequency and prevent fraud (legal basis: legitimate interests, Art. 6(1)(f) GDPR).</li>
 </ul>
-<h3>How many ads we show</h3>
-<p>At most 20 rewarded ads and 8 interstitials per day, with gaps between them. These counters are stored only on your device. The "No ads" option removes interstitials and banners; rewarded ads remain optional.</p>
-<p>We are not responsible for the content of sites that ads link to. Once you tap an ad, the advertiser's privacy policy applies.</p>
-
-<h2 class="display"><span class="n">5</span>In-game purchases and subscriptions</h2>
-<p>You can buy things like "No ads", token and car packs, a season pass and a VIP subscription. All payments are handled by Google Play under the <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a>. We never receive your card number, bank details or billing address.</p>
-<p>From Google Play we receive the order ID, product, price, currency, payment status and purchase token. We check the token on our server (Google Firebase) before granting items, to prevent fraud. This also lets us restore purchases after you reinstall the game.</p>
-<p>You manage subscriptions in the Google Play app: <span class="path">Profile › Payments &amp; subscriptions › Subscriptions</span>. Refunds are handled by Google Play under its rules; for in-game items you can contact us.</p>
-<p>The game has no loot boxes for real money.</p>
-
-<h2 class="display"><span class="n">6</span>Analytics, crash reports and fraud prevention</h2>
-<p><strong>Firebase Analytics (Google)</strong> shows us how the game is played: which missions are too hard, where players stop, how long sessions last and which ad placements are used. Data is linked to a random app installation ID, not to your name or email. Google Signals and sharing data with Google for advertising are turned off.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> sends us a report when the game freezes or crashes: the stack trace, device model, OS and game version, and the app state at the time of the crash.</p>
-<p><strong>Firebase Remote Config (Google)</strong> lets us adjust game settings, such as rewards or ad limits, without releasing a new version. It uses the app installation ID.</p>
-<p><strong>Google Play Integrity</strong> checks that the game comes from Google Play and runs on an unmodified device. This protects fair players from cheaters and us from purchase abuse.</p>
-<p>We base analytics and crash reports on our legitimate interest (improving and securing the game). You can object in <span class="path">Phone › Settings › Game statistics</span>, which turns off Firebase Analytics on your device. Crash reports stay on because we can't fix bugs without them, but you can object to them too by writing to us.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Games, cloud saves, leaderboards and sharing</h2>
-<p>Signing in to <strong>Google Play Games</strong> is optional. If you sign in, we receive your player ID, nickname and avatar. We use them for cloud saves (so you can move to a new phone), achievements and race leaderboards. Other players see your nickname and score on leaderboards. You control your profile visibility in the Google Play Games app.</p>
-<p>Without signing in, your progress is saved only on your device and is lost when you uninstall the game.</p>
-<p>You share photos and clips from the gallery in the in-game phone through Android's standard share menu. Files go wherever you send them. We don't receive them.</p>
-<p>The game has no chat or communication between players.</p>
-
-<h2 class="display"><span class="n">8</span>Children and player age</h2>
-<p>Five Stars Wanted is an action game with cartoon violence, intended for players aged 13 and over and rated 12+ on Google Play. It is not directed at children and is not part of the Google Play Families programme.</p>
-<p>On first launch we ask for your age range. We store only the result on your device, not your date of birth.</p>
+<p>You can change or withdraw your choice at any time: <span class="path">Settings › Privacy › Privacy and ads</span>. The list of Google's ad technology partners is available in the consent form.</p>
+<h3>Your tools in Android and at Google</h3>
+<p>In Android settings (<span class="path">Settings › Google › Ads</span> or <span class="path">Privacy › Ads</span>) you can reset or delete your advertising ID. You can manage Google ad personalisation in <a href="https://myadcenter.google.com/">My Ad Center</a>. More on how Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>You download and update the game through Google Play. The game may check Google Play for a newer version and offer an update – this is handled entirely by the Play Store app. Google processes data for this under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>In the Play Console, Google Play only gives us aggregate statistics (e.g. number of installs, ratings) and anonymous crash reports if you have enabled sharing of diagnostic data in Android. They don't let us identify you.</p>
+<h2 class="display"><span class="n">6</span>Children and player age</h2>
+<p>The game is intended for players aged 13 and over. At first launch we ask for your age range before starting ads:</p>
 <ul>
-<li><strong>16 or older:</strong> you can agree to personalised ads in the consent form.</li>
-<li><strong>13–15:</strong> in line with Art. 8 GDPR and the 16-year threshold that applies to us, we don't ask for consent to personalised ads. We tag ad requests as "under the age of consent", so you only see non-personalised ads.</li>
-<li><strong>Under 13:</strong> we tell you the game isn't meant for your age group. If the game is used anyway, we tag ad requests as "child-directed", show only non-personalised, child-appropriate ads and turn off game statistics.</li>
+<li><strong>under 13</strong> – ad requests are tagged as child-directed; ads are non-personalised and suitable for children only,</li>
+<li><strong>13–15</strong> – ad requests are tagged as under the age of consent; ads are non-personalised only,</li>
+<li><strong>16 and over</strong> – ads follow your choice in the consent form.</li>
 </ul>
-<p>If you are a parent or guardian and believe your child has given us data, contact us and we will delete it.</p>
-
-<h2 class="display"><span class="n">9</span>Who receives data and transfers outside the EEA</h2>
-<p>We only share data with parties needed to run the game. We don't sell data.</p>
-<div class="scroll"><table>
-<thead><tr><th>Recipient</th><th>Service</th><th>Role</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublin, Ireland)</td><td>Firebase Analytics, Crashlytics, Remote Config, purchase verification server</td><td>Processor on our behalf</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (payments, Play Games, Play Integrity)</td><td>Independent controller of Google Play services</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob and ad mediation</td><td>Processor for non-personalised ads; independent controller for personalised ads</td></tr>
-<tr><td>Ad partners: AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Showing ads</td><td>Independent controllers, based on your consent or the legitimate interest stated in the consent form</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Handling correspondence</td><td>Email provider</td></tr>
-<tr><td>Public authorities</td><td>Only when required by law</td><td>Independent controller</td></tr>
-</tbody></table></div>
-<p>The current list of ad partners, with links to their privacy policies, is in the consent form (<span class="path">Phone › Settings › Privacy and ads</span>). Google explains how it uses data from partner apps on <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">this page</a>, and Firebase on its <a href="https://firebase.google.com/support/privacy" rel="noopener">privacy page</a>.</p>
-<p>Some recipients process data outside the European Economic Area, mainly in the United States. Transfers rely on the European Commission's decision on the EU-US Data Privacy Framework (for certified companies such as Google) or on the Standard Contractual Clauses approved by the European Commission. You can get a copy of these safeguards by writing to us.</p>
-
-<h2 class="display"><span class="n">10</span>How long we keep data</h2>
-<div class="scroll"><table>
-<thead><tr><th>Data</th><th>Period</th></tr></thead>
-<tbody>
-<tr><td>Game save and settings on your device</td><td>Until you uninstall the game or clear the app's data</td></tr>
-<tr><td>Play Games cloud save</td><td>Until you delete it in Google Play Games or ask us to delete it</td></tr>
-<tr><td>Firebase Analytics events</td><td>14 months, after which only aggregated statistics remain</td></tr>
-<tr><td>Crashlytics crash reports</td><td>90 days, after which Google starts deleting them</td></tr>
-<tr><td>Purchase data</td><td>As long as tax and accounting law requires, usually 5 years from the end of the year of purchase</td></tr>
-<tr><td>Consent settings</td><td>Until you change them or uninstall the game</td></tr>
-<tr><td>Correspondence with us</td><td>2 years after the matter is closed</td></tr>
-<tr><td>Data held by ad networks</td><td>According to each network's privacy policy</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Your rights</h2>
-<p>Under the GDPR you have the right to:</p>
+<p>We limit ad content to categories suitable for teenagers. If you are a parent and have questions, write to us.</p>
+<h2 class="display"><span class="n">7</span>Recipients and transfers outside the EEA</h2>
+<p>The only recipient of data from the game is Google (Google Ireland Limited and Google LLC in the USA), to the extent described in sections 4 and 5. Google may transfer data outside the European Economic Area, including to the USA, based on the European Commission's decision on the EU-US Data Privacy Framework and standard contractual clauses.</p>
+<p>We may also disclose data to public authorities where the law requires it.</p>
+<h2 class="display"><span class="n">8</span>How long we keep data</h2>
 <ul>
-<li><strong>access</strong> your data and get a copy,</li>
-<li><strong>rectification</strong> of inaccurate data,</li>
-<li><strong>erasure</strong> ("right to be forgotten"),</li>
-<li><strong>restriction</strong> of processing,</li>
-<li><strong>data portability</strong> for data we process under a contract or consent,</li>
-<li><strong>object</strong> to processing based on legitimate interest, including analytics,</li>
-<li><strong>withdraw consent</strong> at any time, without affecting the lawfulness of processing before withdrawal.</li>
+<li>game data on your device – until you reset progress, clear the app's data or uninstall the game,</li>
+<li>ad data – by Google under its data retention rules,</li>
+<li>correspondence with us – until the matter is resolved, no longer than 2 years.</li>
 </ul>
-<p>The easiest way is in the game: change your consent in <span class="path">Phone › Settings › Privacy and ads</span>, and delete your progress on the device with <span class="path">Start over</span> or by uninstalling the game. For anything else, write to <a class="fill" data-fill="email" data-mail></a>. Since we don't know your name or email from the game, we may ask for your installation ID, shown in <span class="path">Phone › Settings › Installation ID</span>, only to find your data.</p>
-<p>You also have the right to lodge a complaint with a supervisory authority. Ours is the President of the Personal Data Protection Office (UODO), ul. Stawki 2, 00-193 Warsaw, Poland, <a href="https://uodo.gov.pl/en" rel="noopener">uodo.gov.pl</a>. You can also contact the authority in the country where you live.</p>
-
-<h2 class="display"><span class="n">12</span>App permissions</h2>
-<div class="scroll"><table>
-<thead><tr><th>Permission</th><th>Why</th></tr></thead>
-<tbody>
-<tr><td>Internet and network state</td><td>Ads, purchases, cloud saves, statistics</td></tr>
-<tr><td>Advertising ID (AD_ID) and Android advertising permissions (Privacy Sandbox) added by ad SDKs</td><td>Showing and counting ads</td></tr>
-<tr><td>Google Play billing (BILLING)</td><td>In-game purchases</td></tr>
-<tr><td>Vibration</td><td>Vibration on crashes (you can turn it off in the game settings)</td></tr>
-</tbody></table></div>
-<p>The game doesn't ask for access to your location, contacts, photos and files, camera or microphone.</p>
-
-<h2 class="display"><span class="n">13</span>Players outside the European Union</h2>
-<p>We apply the same standards to players worldwide.</p>
-<p><strong>California and other US states</strong> with privacy laws: we don't sell data for money. Sharing your advertising ID with ad networks for personalised ads may count as a "sale" or "sharing" for cross-context behavioural advertising under these laws. You can opt out in <span class="path">Phone › Settings › Privacy and ads</span> or by deleting your advertising ID in Android settings. You have the right to access, delete and correct your data, and we won't treat you differently for using these rights.</p>
-<p><strong>United Kingdom:</strong> you have rights under the UK GDPR, matching those in section 11, and you can complain to the ICO.</p>
-<p><strong>Brazil:</strong> we process data in line with the LGPD (Law 13.709/2018), on bases matching those in section 3. Your rights include confirmation of processing, access, correction, anonymisation or deletion, portability, information about recipients and withdrawal of consent. You can complain to the ANPD.</p>
-
-<h2 class="display"><span class="n">14</span>Security, changes, languages and contact</h2>
-<p>The game save on your device is encrypted and protected by a checksum. Connections to our providers are encrypted (HTTPS). Only authorised people can access the Firebase, AdMob and Google Play consoles, protected by two-factor authentication.</p>
-<p>We may update this policy, for example when we add a feature or an ad partner. The current version is always available at <a class="fill" data-fill="policyUrl" data-link></a> and in the game in <span class="path">Phone › Settings › Privacy and ads</span>. We'll tell you about significant changes in the game and ask for your consent again if a change requires it.</p>
-<p>This policy is available in Polish, English, German, French, Spanish and Portuguese. If the versions differ, the Polish version prevails.</p>
-<p>Contact: <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Your rights</h2>
+<p>You have the right to access, rectify and erase your data, to restrict processing, to data portability, to object to processing based on legitimate interests and to withdraw consent at any time (without affecting earlier processing).</p>
+<p>Because game data is only on your device, the quickest way to delete it is yourself (section 3). For ad data, use the consent settings in the game, Android settings and Google's tools (section 4). You can also write to us.</p>
+<p>You have the right to lodge a complaint with a supervisory authority – in Poland, the President of the Personal Data Protection Office (ul. Stawki 2, 00-193 Warsaw, uodo.gov.pl) – or with the authority in your country of residence.</p>
+<h2 class="display"><span class="n">10</span>App permissions</h2>
+<p>The game only uses permissions needed for ads and gameplay: internet and network state access (loading ads), advertising ID (AD_ID, added by the Google Mobile Ads SDK) and vibration (game effects, can be turned off in settings). The game never asks for location, contacts, photos, files, camera or microphone.</p>
+<h2 class="display"><span class="n">11</span>Players outside the European Union</h2>
+<p>We apply this policy to players worldwide. We don't sell personal data or share it for payment. Residents of places such as California, the UK and Brazil can exercise their rights under local law (e.g. CCPA/CPRA, UK GDPR, LGPD) by writing to us or using the tools described in section 4. Outside Europe the consent form may not appear – you can then turn off ad personalisation in Android settings.</p>
+<h2 class="display"><span class="n">12</span>Changes, languages and contact</h2>
+<p>We may update this policy, for example when we add new features or services to the game. The current version is always at <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a>, and we will announce significant changes in the game. The policy is available in 6 languages; in case of discrepancies, the Polish version prevails.</p>
+<p>Contact: <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
+
 <article data-lang="de" lang="de">
 <h1 class="display">Datenschutzerklärung</h1>
-<p class="meta">Five Stars Wanted · gültig ab <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">Diese Erklärung beschreibt, welche Daten das Handyspiel Five Stars Wanted für Android verarbeitet, zu welchem Zweck und welche Rechte du hast. Sie gilt für das gesamte Spiel, alle Bezirke, Modi und Updates sowie für die Seite des Spiels bei Google Play.</p>
-
+<p class="meta">Five Stars Wanted · gültig ab <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">Diese Erklärung beschreibt, welche Daten das Handyspiel Five Stars Wanted für Android verarbeitet, wer sie verarbeitet und welche Rechte du hast.</p>
 <h2 class="display"><span class="n">1</span>Das Wichtigste in Kürze</h2>
 <ul class="summary">
-<li><strong>Du legst bei uns kein Konto an.</strong> Das Spiel fragt nie nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Fortschritt und Einstellungen (z. B. Sprache) werden auf deinem Gerät gespeichert und, wenn du dich bei Google Play Games anmeldest, auch in der Google-Cloud.</li>
-<li><strong>Werbung finanziert das Spiel.</strong> Für Werbung nutzen wir die Werbe-ID deines Geräts und grundlegende Geräteinformationen. Personalisierte Werbung zeigen wir nur mit deiner Einwilligung.</li>
-<li><strong>Statistiken und Absturzberichte</strong> helfen uns, das Spiel zu verbessern. Sie betreffen die Spielweise und das Verhalten der App, nicht deine Identität.</li>
-<li><strong>Zahlungen wickelt Google Play ab.</strong> Wir sehen weder deine Kartennummer noch deine Zahlungsdaten.</li>
-<li><strong>Wir verkaufen deine Daten nicht</strong> und nutzen sie nur für den Spielbetrieb, die Werbung und die Verbesserung des Spiels.</li>
-<li><strong>Deine Einwilligung kannst du jederzeit ändern</strong>, im Spiel unter <span class="path">Handy › Optionen › Datenschutz und Werbung</span>.</li>
-<li><strong>Das Spiel ist nicht für Kinder unter 13 Jahren gedacht.</strong> Spieler unter 16 sehen ausschließlich nicht personalisierte Werbung.</li>
-<li><strong>Wir haben keinen Zugriff</strong> auf deinen GPS-Standort, deine Kontakte, Fotos, Kamera oder dein Mikrofon.</li>
+<li><strong>Du legst kein Konto an</strong> und gibst uns keine Daten. Das Spiel fragt nie nach Name, E-Mail-Adresse oder Telefonnummer.</li>
+<li><strong>Spielstand und Einstellungen werden nur auf deinem Gerät gespeichert.</strong> Wir haben keine Server, und das Spiel sendet uns weder Daten noch Statistiken.</li>
+<li><strong>Werbung liefert Google AdMob.</strong> Das ist der einzige externe Dienst im Spiel. Personalisierte Werbung gibt es nur mit deiner Einwilligung.</li>
+<li><strong>Deine Einwilligung änderst du jederzeit</strong> im Spiel: <span class="path">Einstellungen › Datenschutz › Datenschutz und Werbung</span>.</li>
+<li><strong>Das Spiel richtet sich nicht an Kinder unter 13 Jahren.</strong> Spieler unter 16 sehen nur nicht personalisierte Werbung.</li>
+<li><strong>Wir verkaufen keine Daten.</strong> Das Spiel hat keine Käufe, keine Anmeldung und keinen Zugriff auf Standort, Kontakte, Fotos, Kamera oder Mikrofon.</li>
 </ul>
-
 <h2 class="display"><span class="n">2</span>Verantwortlicher und Kontakt</h2>
-<p>Verantwortlicher ist <span class="fill" data-fill="company"></span>, Herausgeber von Five Stars Wanted („wir“).</p>
-<p>Bei Fragen zum Datenschutz schreib an <a class="fill" data-fill="email" data-mail></a>. Wir antworten innerhalb von 30 Tagen und sagen Bescheid, wenn eine komplexe Anfrage länger dauert. Einen Datenschutzbeauftragten haben wir nicht benannt, da dies in unserer Größe gesetzlich nicht vorgeschrieben ist.</p>
-<p>Auch unsere Dienstleister (z. B. Google und Werbenetzwerke) verarbeiten Daten. Einige handeln als unsere Auftragsverarbeiter, andere – insbesondere Werbenetzwerke bei personalisierter Werbung – als eigenständige Verantwortliche nach ihren eigenen Datenschutzerklärungen (Abschnitt 9).</p>
-
-<h2 class="display"><span class="n">3</span>Welche Daten wir verarbeiten und warum</h2>
-<p>Wir verarbeiten nur Daten, die für den Spielbetrieb, Werbung, Käufe und die Verbesserung des Spiels nötig sind. Die Rechtsgrundlagen ergeben sich aus Art. 6 Abs. 1 DSGVO.</p>
+<p>Herausgeber des Spiels und verantwortlich für die Datenverarbeitung im Spiel ist <strong>Krystian Szydłowski</strong> („wir“).</p>
+<p>Bei Datenschutzfragen schreib an <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. Wir antworten innerhalb von 30 Tagen.</p>
+<p>Werbebezogene Daten verarbeitet Google (Abschnitt 4). Bei personalisierter Werbung handelt Google als eigener Verantwortlicher nach seiner eigenen Datenschutzerklärung.</p>
+<h2 class="display"><span class="n">3</span>Daten, die das Spiel selbst speichert</h2>
+<p>Das Spiel speichert auf deinem Gerät nur, was es zum Funktionieren braucht. <strong>Diese Daten verlassen dein Handy nicht</strong> – wir haben keinen Zugriff darauf.</p>
 <div class="scroll"><table>
-<thead><tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage</th><th>Quelle</th></tr></thead>
+<thead><tr><th>Daten</th><th>Wozu</th></tr></thead>
 <tbody>
-<tr><td>Spielfortschritt (Missionen, Geld, Autos) und Einstellungen (Sprache, Steuerung, Lautstärke)</td><td>Speichern und Laden des Spiels</td><td>Vertragserfüllung (lit. b)</td><td>Spiel, Speicherung auf dem Gerät</td></tr>
-<tr><td>Play-Games-Spieler-ID, Spitzname, Avatar, Cloud-Spielstand, Ergebnisse</td><td>Cloud-Speicherung, Ranglisten, Erfolge</td><td>Vertragserfüllung (lit. b)</td><td>Google Play Games, wenn du dich anmeldest</td></tr>
-<tr><td>Werbe-ID (AAID), IP-Adresse, Gerätemodell, Betriebssystem, Sprache, ungefähres Land</td><td>Anzeige von Werbung, Häufigkeitsbegrenzung, Schutz vor Werbebetrug</td><td>Einwilligung (lit. a) für personalisierte Werbung; berechtigtes Interesse (lit. f) für nicht personalisierte Werbung und Betrugsschutz</td><td>Gerät, Werbe-SDKs</td></tr>
-<tr><td>Informationen über angezeigte und angesehene Werbung</td><td>Vergabe von Belohnungen, tägliche Werbelimits</td><td>Vertragserfüllung (lit. b)</td><td>Spiel, Werbe-SDKs</td></tr>
-<tr><td>Einwilligungsstring (TCF) und Datenschutzeinstellungen</td><td>Speichern deiner Auswahl</td><td>Rechtliche Verpflichtung (lit. c)</td><td>Einwilligungsfenster im Spiel</td></tr>
-<tr><td>Altersgruppe (wir speichern kein Geburtsdatum)</td><td>Auswahl der altersgerechten Werbeart</td><td>Rechtliche Verpflichtung (lit. c)</td><td>Frage beim ersten Start</td></tr>
-<tr><td>Bestell-ID, Produkt, Preis, Währung, Status, Kauf-Token</td><td>Vergabe gekaufter Gegenstände, Wiederherstellung von Käufen, Abrechnung</td><td>Vertragserfüllung (lit. b); rechtliche Verpflichtung (lit. c) für Buchhaltungsunterlagen</td><td>Google Play</td></tr>
-<tr><td>Installations-ID der App, Spielereignisse (z. B. abgeschlossene Mission, Sitzungsdauer), Gerätemodell, Spielversion</td><td>Statistiken, Erkennen zu schwerer Missionen, Balancing der Spielwirtschaft</td><td>Berechtigtes Interesse (lit. f) – Verbesserung des Spiels</td><td>Firebase Analytics</td></tr>
-<tr><td>Absturzberichte: App-Zustand, Gerätemodell, Betriebssystem, Stacktrace</td><td>Fehlerbehebung</td><td>Berechtigtes Interesse (lit. f)</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Ergebnis der Integritätsprüfung von Gerät und App</td><td>Schutz vor Cheats und veränderten Spielversionen</td><td>Berechtigtes Interesse (lit. f)</td><td>Google Play Integrity</td></tr>
-<tr><td>E-Mail-Adresse und Inhalt der Nachricht</td><td>Beantwortung deiner Anfrage</td><td>Berechtigtes Interesse (lit. f)</td><td>Du, wenn du uns schreibst</td></tr>
+<tr><td>Spielstand (Missionen, Geld, Autos, Waffen) und Einstellungen (Sprache, Steuerung, Grafik, Lautstärke)</td><td>Speichern und Laden des Spiels</td></tr>
+<tr><td>Beim ersten Start gewählte Altersgruppe (kein Geburtsdatum)</td><td>Passende Werbeart für dein Alter</td></tr>
+<tr><td>Zähler angesehener Werbung und Zeitpunkt der letzten Werbung</td><td>Belohnungen für Werbung und Limits, damit es nicht zu viel Werbung gibt</td></tr>
+<tr><td>Zufällige Installations-ID</td><td>Interne Spiellogik; wird nirgendwohin gesendet</td></tr>
 </tbody></table></div>
-<p>Wir verarbeiten keine besonderen Kategorien personenbezogener Daten (z. B. Gesundheit oder Weltanschauung), erheben keinen genauen Standort und verknüpfen Spieldaten nicht mit anderen Quellen, um dich zu identifizieren.</p>
-<p>Wir treffen keine ausschließlich automatisierten Entscheidungen mit rechtlicher Wirkung über dich. Die Werbeauswahl durch Werbenetzwerke ist Profiling, erfolgt aber nur mit deiner Einwilligung, die du widerrufen kannst.</p>
-
-<h2 class="display"><span class="n">4</span>Werbung und Einwilligung</h2>
-<p>Das Spiel ist kostenlos und wird durch Werbung finanziert. Wir zeigen Belohnungswerbung (die du freiwillig ansiehst, z. B. um eine Missionsbelohnung zu verdoppeln), Vollbildwerbung zwischen Missionen und in künftigen Versionen Werbung auf Plakatwänden in der Spielwelt. Während der Action zeigen wir keine Werbung.</p>
-<h3>Einwilligungsfenster</h3>
-<p>Beim ersten Start im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz zeigen wir das Einwilligungsfenster von Google (User Messaging Platform) nach dem IAB Transparency &amp; Consent Framework. Dort entscheidest du, ob du personalisierter Werbung und der Verarbeitung durch einzelne Werbepartner zustimmst. Du kannst auch ablehnen. Das Spiel funktioniert dann genauso, die Werbung ist nicht personalisiert.</p>
-<h3>Personalisierte und nicht personalisierte Werbung</h3>
+<p>Du löschst diese Daten im Spiel (<span class="path">Einstellungen › Datenschutz › Neu anfangen</span>), indem du die App-Daten in den Android-Einstellungen löschst oder das Spiel deinstallierst. Deine Werbe-Einwilligung speichert auch Google auf deinem Gerät (Abschnitt 4).</p>
+<h2 class="display"><span class="n">4</span>Werbung (Google AdMob)</h2>
+<p>Das Spiel finanziert sich durch Werbung: Vollbildwerbung (höchstens alle paar Minuten, nie während der Action) und Werbung mit Belohnung, die du nur ansiehst, wenn du selbst eine Belohnung wählst. Die Werbung liefert <strong>Google AdMob</strong> (Google Ireland Limited, außerhalb Europas Google LLC) über das Google Mobile Ads SDK.</p>
+<h3>Welche Daten Google erhebt</h3>
 <ul>
-<li><strong>Personalisiert</strong> (nur mit Einwilligung): Werbenetzwerke wählen Werbung anhand deiner Werbe-ID und deiner Aktivität in verschiedenen Apps aus.</li>
-<li><strong>Nicht personalisiert</strong>: Die Auswahl richtet sich nach dem Kontext, z. B. Land, Sprache und Gerätetyp. Auch dabei nutzen Netzwerke Kennungen, um die Häufigkeit zu begrenzen, Betrug zu verhindern und Einblendungen abzurechnen.</li>
+<li>Werbe-ID des Geräts und App-Set-ID,</li>
+<li>IP-Adresse und daraus abgeleiteter ungefährer Standort (Land, Region),</li>
+<li>Geräte- und Systeminformationen: Modell, Android-Version, Sprache, Verbindungsart,</li>
+<li>Interaktionen mit Werbung: Einblendungen, Klicks, vollständig angesehene Werbung,</li>
+<li>Diagnosedaten des SDK (z. B. Abstürze und Leistung).</li>
 </ul>
-<h3>So änderst du deine Auswahl</h3>
+<p>Zwecke: Ausspielen und Messen von Werbung, Begrenzung von Wiederholungen, Erkennung von Werbebetrug und – mit deiner Einwilligung – auf deine Interessen zugeschnittene Werbung. Die Daten werden bei der Übertragung verschlüsselt.</p>
+<h3>Einwilligung (Europa, Vereinigtes Königreich, Schweiz)</h3>
+<p>Beim ersten Start zeigt das Spiel das Einwilligungsfenster von Google (zertifizierte Consent-Management-Plattform gemäß IAB TCF). Du kannst:</p>
 <ul>
-<li>Im Spiel: <span class="path">Handy › Optionen › Datenschutz und Werbung</span> öffnet das Einwilligungsfenster erneut.</li>
-<li>In Android: Unter <span class="path">Einstellungen › Datenschutz › Werbung</span> (Bezeichnungen je nach Hersteller) kannst du deine Werbe-ID zurücksetzen oder löschen. Danach erhalten Werbenetzwerke sie nicht mehr.</li>
+<li><strong>einwilligen</strong> – du siehst personalisierte Werbung (Rechtsgrundlage: Einwilligung, Art. 6 Abs. 1 lit. a DSGVO),</li>
+<li><strong>ablehnen oder nur einzelne Zwecke wählen</strong> – du siehst nicht personalisierte Werbung, die nach Kontext (z. B. Land und Sprache) ausgewählt wird. Auch dann nutzt Google Daten zum Zählen von Einblendungen, für Limits und gegen Betrug (Rechtsgrundlage: berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</li>
 </ul>
-<h3>Wie viel Werbung wir zeigen</h3>
-<p>Höchstens 20 Belohnungs- und 8 Vollbildwerbungen pro Tag, mit Pausen dazwischen. Diese Zähler speichern wir nur auf deinem Gerät. Die Option „Ohne Werbung“ entfernt Vollbildwerbung und Banner; Belohnungswerbung bleibt freiwillig.</p>
-<p>Für Inhalte von Seiten, auf die Werbung verlinkt, sind wir nicht verantwortlich. Nach dem Antippen einer Werbung gilt die Datenschutzerklärung des Werbetreibenden.</p>
-
-<h2 class="display"><span class="n">5</span>In-Game-Käufe und Abos</h2>
-<p>Im Spiel kannst du u. a. „Ohne Werbung“, Token- und Autopakete, einen Saisonpass und ein VIP-Abo kaufen. Alle Zahlungen wickelt Google Play gemäß der <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Datenschutzerklärung von Google</a> ab. Wir erhalten weder Kartennummer noch Bankdaten oder Rechnungsadresse.</p>
-<p>Von Google Play erhalten wir Bestell-ID, Produkt, Preis, Währung, Zahlungsstatus und Kauf-Token. Den Token prüfen wir auf unserem Server (Google Firebase), bevor wir Gegenstände vergeben, um Betrug zu verhindern. So können wir Käufe auch nach einer Neuinstallation wiederherstellen.</p>
-<p>Abos verwaltest du in der Google-Play-App: <span class="path">Profil › Zahlungen &amp; Abos › Abos</span>. Erstattungen bearbeitet Google Play nach seinen Regeln; bei Fragen zu In-Game-Gegenständen kannst du uns schreiben.</p>
-<p>Im Spiel gibt es keine Lootboxen für echtes Geld.</p>
-
-<h2 class="display"><span class="n">6</span>Statistiken, Absturzberichte und Betrugsschutz</h2>
-<p><strong>Firebase Analytics (Google)</strong> zeigt uns, wie das Spiel gespielt wird: welche Missionen zu schwer sind, wo Spieler aufhören, wie lange Sitzungen dauern und welche Werbeplätze genutzt werden. Die Daten sind mit einer zufälligen Installations-ID verknüpft, nicht mit deinem Namen oder deiner E-Mail-Adresse. Google Signals und die Weitergabe von Daten an Google für Werbezwecke sind deaktiviert.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> schickt uns einen Bericht, wenn das Spiel hängt oder abstürzt: Stacktrace, Gerätemodell, System- und Spielversion sowie den Zustand der App zum Zeitpunkt des Absturzes.</p>
-<p><strong>Firebase Remote Config (Google)</strong> erlaubt es uns, Spielparameter wie Belohnungen oder Werbelimits ohne neue Version anzupassen. Dabei wird die Installations-ID verwendet.</p>
-<p><strong>Google Play Integrity</strong> prüft, ob das Spiel aus Google Play stammt und auf einem unveränderten Gerät läuft. Das schützt ehrliche Spieler vor Cheatern und uns vor Missbrauch bei Käufen.</p>
-<p>Statistiken und Absturzberichte stützen wir auf unser berechtigtes Interesse (Verbesserung und Sicherheit des Spiels). Du kannst unter <span class="path">Handy › Optionen › Spielstatistik</span> widersprechen; dann schalten wir Firebase Analytics auf deinem Gerät ab. Absturzberichte bleiben aktiv, weil wir ohne sie keine Fehler beheben können – du kannst ihnen aber per E-Mail an uns ebenfalls widersprechen.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Games, Cloud-Speicherung, Ranglisten und Teilen</h2>
-<p>Die Anmeldung bei <strong>Google Play Games</strong> ist freiwillig. Wenn du dich anmeldest, erhalten wir deine Spieler-ID, deinen Spitznamen und deinen Avatar. Wir nutzen sie für die Cloud-Speicherung (um deinen Fortschritt auf ein neues Handy mitzunehmen), Erfolge und Ranglisten bei Rennen. Andere Spieler sehen deinen Spitznamen und dein Ergebnis in den Ranglisten. Die Sichtbarkeit deines Profils stellst du in der App Google Play Games ein.</p>
-<p>Ohne Anmeldung wird dein Fortschritt nur auf deinem Gerät gespeichert und geht bei der Deinstallation verloren.</p>
-<p>Fotos und Clips aus der Galerie im Spielhandy teilst du über das normale Android-Teilen-Menü. Die Dateien landen dort, wohin du sie schickst. Wir erhalten sie nicht.</p>
-<p>Das Spiel hat keinen Chat und keine Kommunikation zwischen Spielern.</p>
-
-<h2 class="display"><span class="n">8</span>Kinder und Alter der Spieler</h2>
-<p>Five Stars Wanted ist ein Actionspiel mit comicartiger Gewalt für Spieler ab 13 Jahren und hat bei Google Play die Altersfreigabe 12+. Es richtet sich nicht an Kinder und nimmt nicht am Google-Play-Programm für Familien teil.</p>
-<p>Beim ersten Start fragen wir nach deiner Altersgruppe. Auf dem Gerät speichern wir nur das Ergebnis, nicht dein Geburtsdatum.</p>
+<p>Deine Wahl änderst oder widerrufst du jederzeit: <span class="path">Einstellungen › Datenschutz › Datenschutz und Werbung</span>. Die Liste der Werbetechnologie-Partner von Google findest du im Einwilligungsfenster.</p>
+<h3>Deine Werkzeuge in Android und bei Google</h3>
+<p>In den Android-Einstellungen (<span class="path">Einstellungen › Google › Werbung</span> oder <span class="path">Datenschutz › Werbung</span>) kannst du deine Werbe-ID zurücksetzen oder löschen. Die Personalisierung von Google-Werbung verwaltest du in <a href="https://myadcenter.google.com/">Mein Werbecenter</a>. Mehr dazu, wie Google Daten aus Partner-Apps nutzt: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>Du lädst und aktualisierst das Spiel über Google Play. Das Spiel kann bei Google Play prüfen, ob eine neuere Version verfügbar ist, und eine Aktualisierung anbieten – das übernimmt vollständig die Play Store-App. Google verarbeitet dabei Daten gemäß der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+<p>In der Play Console stellt uns Google Play nur zusammengefasste Statistiken (z. B. Anzahl der Installationen, Bewertungen) und anonyme Absturzberichte zur Verfügung, sofern du in Android die Freigabe von Diagnosedaten aktiviert hast. Daraus können wir dich nicht identifizieren.</p>
+<h2 class="display"><span class="n">6</span>Kinder und Alter der Spieler</h2>
+<p>Das Spiel ist für Spieler ab 13 Jahren gedacht. Beim ersten Start fragen wir nach deiner Altersgruppe, bevor Werbung startet:</p>
 <ul>
-<li><strong>16 Jahre und älter:</strong> Du kannst im Einwilligungsfenster personalisierter Werbung zustimmen.</li>
-<li><strong>13–15 Jahre:</strong> Gemäß Art. 8 DSGVO und der für uns geltenden Altersgrenze von 16 Jahren fragen wir nicht nach einer Einwilligung in personalisierte Werbung. Wir kennzeichnen Werbeanfragen als „unter dem Einwilligungsalter“, sodass du nur nicht personalisierte Werbung siehst.</li>
-<li><strong>Unter 13 Jahren:</strong> Wir weisen darauf hin, dass das Spiel nicht für diese Altersgruppe gedacht ist. Wird es trotzdem genutzt, kennzeichnen wir Werbeanfragen als „kindgerecht“, zeigen nur nicht personalisierte, kindgerechte Werbung und schalten die Spielstatistik ab.</li>
+<li><strong>unter 13</strong> – Werbeanfragen werden als an Kinder gerichtet gekennzeichnet; nur nicht personalisierte, kindgerechte Werbung,</li>
+<li><strong>13–15</strong> – Werbeanfragen werden als „unter dem Einwilligungsalter“ gekennzeichnet; nur nicht personalisierte Werbung,</li>
+<li><strong>ab 16</strong> – Werbung entsprechend deiner Wahl im Einwilligungsfenster.</li>
 </ul>
-<p>Wenn du Elternteil oder Erziehungsberechtigter bist und glaubst, dass dein Kind uns Daten übermittelt hat, schreib uns. Wir löschen sie.</p>
-
-<h2 class="display"><span class="n">9</span>Empfänger und Übermittlung außerhalb des EWR</h2>
-<p>Wir geben Daten nur an Stellen weiter, die für den Spielbetrieb nötig sind. Wir verkaufen keine Daten.</p>
-<div class="scroll"><table>
-<thead><tr><th>Empfänger</th><th>Dienst</th><th>Rolle</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublin, Irland)</td><td>Firebase Analytics, Crashlytics, Remote Config, Server zur Kaufprüfung</td><td>Auftragsverarbeiter in unserem Auftrag</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (Zahlungen, Play Games, Play Integrity)</td><td>Eigenständiger Verantwortlicher für Google-Play-Dienste</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob und Werbevermittlung</td><td>Auftragsverarbeiter bei nicht personalisierter, eigenständiger Verantwortlicher bei personalisierter Werbung</td></tr>
-<tr><td>Werbepartner: AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Anzeige von Werbung</td><td>Eigenständige Verantwortliche, auf Grundlage deiner Einwilligung oder des im Einwilligungsfenster genannten berechtigten Interesses</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Bearbeitung von Korrespondenz</td><td>E-Mail-Anbieter</td></tr>
-<tr><td>Behörden</td><td>Nur wenn gesetzlich vorgeschrieben</td><td>Eigenständiger Verantwortlicher</td></tr>
-</tbody></table></div>
-<p>Die aktuelle Liste der Werbepartner mit Links zu ihren Datenschutzerklärungen findest du im Einwilligungsfenster (<span class="path">Handy › Optionen › Datenschutz und Werbung</span>). Wie Google Daten aus Partner-Apps nutzt, erklärt <a href="https://policies.google.com/technologies/partner-sites?hl=de" rel="noopener">diese Seite</a>, Firebase auf seiner <a href="https://firebase.google.com/support/privacy" rel="noopener">Datenschutzseite</a>.</p>
-<p>Einige Empfänger verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, vor allem in den USA. Grundlage ist der Angemessenheitsbeschluss der Europäischen Kommission zum EU-US Data Privacy Framework (bei zertifizierten Unternehmen wie Google) oder die von der Europäischen Kommission genehmigten Standardvertragsklauseln. Eine Kopie dieser Garantien erhältst du auf Anfrage.</p>
-
-<h2 class="display"><span class="n">10</span>Wie lange wir Daten speichern</h2>
-<div class="scroll"><table>
-<thead><tr><th>Daten</th><th>Dauer</th></tr></thead>
-<tbody>
-<tr><td>Spielstand und Einstellungen auf dem Gerät</td><td>Bis zur Deinstallation oder zum Löschen der App-Daten</td></tr>
-<tr><td>Cloud-Spielstand bei Play Games</td><td>Bis du ihn in Google Play Games löschst oder uns um Löschung bittest</td></tr>
-<tr><td>Ereignisse in Firebase Analytics</td><td>14 Monate, danach bleiben nur zusammengefasste Statistiken</td></tr>
-<tr><td>Absturzberichte in Crashlytics</td><td>90 Tage, danach beginnt Google mit der Löschung</td></tr>
-<tr><td>Kaufdaten</td><td>So lange, wie Steuer- und Buchhaltungsrecht es verlangt, in der Regel 5 Jahre ab Ende des Kaufjahres</td></tr>
-<tr><td>Einwilligungseinstellungen</td><td>Bis du sie änderst oder das Spiel deinstallierst</td></tr>
-<tr><td>Korrespondenz mit uns</td><td>2 Jahre nach Abschluss des Anliegens</td></tr>
-<tr><td>Daten bei Werbenetzwerken</td><td>Gemäß der Datenschutzerklärung des jeweiligen Netzwerks</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Deine Rechte</h2>
-<p>Nach der DSGVO hast du das Recht auf:</p>
+<p>Wir beschränken Werbeinhalte auf für Jugendliche geeignete Kategorien. Wenn du Elternteil bist und Fragen hast, schreib uns.</p>
+<h2 class="display"><span class="n">7</span>Empfänger und Übermittlung außerhalb des EWR</h2>
+<p>Einziger Empfänger von Daten aus dem Spiel ist Google (Google Ireland Limited und Google LLC in den USA) im in den Abschnitten 4 und 5 beschriebenen Umfang. Google kann Daten außerhalb des Europäischen Wirtschaftsraums übermitteln, auch in die USA, auf Grundlage des Angemessenheitsbeschlusses der Europäischen Kommission zum EU-US Data Privacy Framework und von Standardvertragsklauseln.</p>
+<p>Wir können Daten auch an Behörden weitergeben, wenn das Gesetz es verlangt.</p>
+<h2 class="display"><span class="n">8</span>Speicherdauer</h2>
 <ul>
-<li><strong>Auskunft</strong> über deine Daten und eine Kopie davon,</li>
-<li><strong>Berichtigung</strong> unrichtiger Daten,</li>
-<li><strong>Löschung</strong> („Recht auf Vergessenwerden“),</li>
-<li><strong>Einschränkung</strong> der Verarbeitung,</li>
-<li><strong>Datenübertragbarkeit</strong> für Daten, die wir aufgrund eines Vertrags oder einer Einwilligung verarbeiten,</li>
-<li><strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage berechtigter Interessen, einschließlich Statistik,</li>
-<li><strong>Widerruf deiner Einwilligung</strong> jederzeit, ohne dass die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung berührt wird.</li>
+<li>Spieldaten auf deinem Gerät – bis du den Fortschritt zurücksetzt, die App-Daten löschst oder das Spiel deinstallierst,</li>
+<li>Werbedaten – bei Google gemäß dessen Aufbewahrungsregeln,</li>
+<li>Korrespondenz mit uns – bis zur Erledigung des Anliegens, höchstens 2 Jahre.</li>
 </ul>
-<p>Am einfachsten geht das im Spiel: Die Einwilligung änderst du unter <span class="path">Handy › Optionen › Datenschutz und Werbung</span>, deinen Fortschritt auf dem Gerät löschst du mit <span class="path">Neu anfangen</span> oder durch Deinstallation. Für alles andere schreib an <a class="fill" data-fill="email" data-mail></a>. Da wir aus dem Spiel weder Namen noch E-Mail kennen, fragen wir eventuell nach deiner Installations-ID unter <span class="path">Handy › Optionen › Installations-ID</span> – nur um deine Daten zu finden.</p>
-<p>Du hast außerdem das Recht, dich bei einer Aufsichtsbehörde zu beschweren. Für uns zuständig ist der Präsident des polnischen Amtes für den Schutz personenbezogener Daten (UODO), ul. Stawki 2, 00-193 Warschau, Polen, <a href="https://uodo.gov.pl/en" rel="noopener">uodo.gov.pl</a>. Du kannst dich auch an die Datenschutzbehörde in deinem Land wenden.</p>
-
-<h2 class="display"><span class="n">12</span>App-Berechtigungen</h2>
-<div class="scroll"><table>
-<thead><tr><th>Berechtigung</th><th>Wofür</th></tr></thead>
-<tbody>
-<tr><td>Internetzugriff und Netzwerkstatus</td><td>Werbung, Käufe, Cloud-Speicherung, Statistik</td></tr>
-<tr><td>Werbe-ID (AD_ID) und Android-Werbeberechtigungen (Privacy Sandbox), die von Werbe-SDKs hinzugefügt werden</td><td>Anzeige und Abrechnung von Werbung</td></tr>
-<tr><td>Google-Play-Abrechnung (BILLING)</td><td>In-Game-Käufe</td></tr>
-<tr><td>Vibration</td><td>Vibration bei Zusammenstößen (in den Spieloptionen abschaltbar)</td></tr>
-</tbody></table></div>
-<p>Das Spiel fragt nicht nach Zugriff auf Standort, Kontakte, Fotos und Dateien, Kamera oder Mikrofon.</p>
-
-<h2 class="display"><span class="n">13</span>Spieler außerhalb der Europäischen Union</h2>
-<p>Wir wenden weltweit dieselben Standards an.</p>
-<p><strong>Kalifornien und andere US-Bundesstaaten</strong> mit Datenschutzgesetzen: Wir verkaufen keine Daten gegen Geld. Die Weitergabe der Werbe-ID an Werbenetzwerke für personalisierte Werbung kann nach diesen Gesetzen als „Verkauf“ oder „Weitergabe“ für verhaltensbasierte Werbung gelten. Du kannst unter <span class="path">Handy › Optionen › Datenschutz und Werbung</span> widersprechen oder deine Werbe-ID in den Android-Einstellungen löschen. Du hast das Recht auf Auskunft, Löschung und Berichtigung und wirst für die Ausübung dieser Rechte nicht benachteiligt.</p>
-<p><strong>Vereinigtes Königreich:</strong> Dir stehen die Rechte nach der UK GDPR zu, die denen in Abschnitt 11 entsprechen, und du kannst dich beim ICO beschweren.</p>
-<p><strong>Brasilien:</strong> Wir verarbeiten Daten gemäß dem LGPD (Gesetz 13.709/2018) auf Grundlagen, die denen in Abschnitt 3 entsprechen. Du hast u. a. das Recht auf Bestätigung der Verarbeitung, Auskunft, Berichtigung, Anonymisierung oder Löschung, Übertragbarkeit, Information über Empfänger und Widerruf der Einwilligung. Beschwerden richtest du an die ANPD.</p>
-
-<h2 class="display"><span class="n">14</span>Sicherheit, Änderungen, Sprachfassungen und Kontakt</h2>
-<p>Der Spielstand auf deinem Gerät ist verschlüsselt und durch eine Prüfsumme geschützt. Verbindungen zu unseren Dienstleistern sind verschlüsselt (HTTPS). Zugriff auf die Konsolen von Firebase, AdMob und Google Play haben nur befugte Personen mit Zwei-Faktor-Authentifizierung.</p>
-<p>Wir können diese Erklärung aktualisieren, z. B. wenn wir eine Funktion oder einen Werbepartner hinzufügen. Die aktuelle Fassung findest du immer unter <a class="fill" data-fill="policyUrl" data-link></a> und im Spiel unter <span class="path">Handy › Optionen › Datenschutz und Werbung</span>. Über wesentliche Änderungen informieren wir im Spiel und bitten erneut um deine Einwilligung, wenn eine Änderung sie erfordert.</p>
-<p>Diese Erklärung gibt es auf Polnisch, Englisch, Deutsch, Französisch, Spanisch und Portugiesisch. Bei Abweichungen zwischen den Fassungen ist die polnische Fassung maßgeblich.</p>
-<p>Kontakt: <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit, Widerspruch gegen Verarbeitung auf Grundlage berechtigter Interessen sowie auf jederzeitigen Widerruf der Einwilligung (ohne Auswirkung auf die frühere Verarbeitung).</p>
+<p>Da die Spieldaten nur auf deinem Gerät liegen, löschst du sie am schnellsten selbst (Abschnitt 3). Für Werbedaten nutze die Einwilligungseinstellungen im Spiel, die Android-Einstellungen und die Werkzeuge von Google (Abschnitt 4). Du kannst uns auch schreiben.</p>
+<p>Du hast das Recht, dich bei einer Aufsichtsbehörde zu beschweren – in Polen beim Präsidenten des Amtes für den Schutz personenbezogener Daten (ul. Stawki 2, 00-193 Warschau, uodo.gov.pl) – oder bei der Behörde in deinem Wohnsitzland.</p>
+<h2 class="display"><span class="n">10</span>App-Berechtigungen</h2>
+<p>Das Spiel nutzt nur Berechtigungen, die für Werbung und das Spiel nötig sind: Internet- und Netzwerkstatus-Zugriff (Laden von Werbung), Werbe-ID (AD_ID, hinzugefügt durch das Google Mobile Ads SDK) und Vibration (Spieleffekte, in den Einstellungen abschaltbar). Das Spiel fragt nie nach Standort, Kontakten, Fotos, Dateien, Kamera oder Mikrofon.</p>
+<h2 class="display"><span class="n">11</span>Spieler außerhalb der Europäischen Union</h2>
+<p>Wir wenden diese Erklärung weltweit an. Wir verkaufen keine personenbezogenen Daten und geben sie nicht gegen Entgelt weiter. Einwohner z. B. Kaliforniens, des Vereinigten Königreichs und Brasiliens können ihre Rechte nach lokalem Recht (z. B. CCPA/CPRA, UK GDPR, LGPD) wahrnehmen, indem sie uns schreiben oder die Werkzeuge aus Abschnitt 4 nutzen. Außerhalb Europas erscheint das Einwilligungsfenster eventuell nicht – personalisierte Werbung schaltest du dann in den Android-Einstellungen ab.</p>
+<h2 class="display"><span class="n">12</span>Änderungen, Sprachfassungen und Kontakt</h2>
+<p>Wir können diese Erklärung aktualisieren, z. B. wenn wir neue Funktionen oder Dienste hinzufügen. Die aktuelle Fassung findest du immer unter <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a>; über wesentliche Änderungen informieren wir im Spiel. Die Erklärung gibt es in 6 Sprachen; bei Abweichungen gilt die polnische Fassung.</p>
+<p>Kontakt: <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
+
 <article data-lang="fr" lang="fr">
 <h1 class="display">Politique de confidentialité</h1>
-<p class="meta">Five Stars Wanted · en vigueur depuis le <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">Cette politique explique quelles données le jeu mobile Five Stars Wanted pour Android traite, dans quel but, et quels sont vos droits. Elle couvre l'ensemble du jeu, tous les quartiers, modes et mises à jour, ainsi que la page du jeu sur Google Play.</p>
-
+<p class="meta">Five Stars Wanted · en vigueur depuis le <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">Cette politique explique quelles données le jeu mobile Five Stars Wanted pour Android traite, qui les traite et quels sont tes droits.</p>
 <h2 class="display"><span class="n">1</span>L'essentiel en bref</h2>
 <ul class="summary">
-<li><strong>Vous ne créez pas de compte chez nous.</strong> Le jeu ne demande jamais votre nom, votre adresse e-mail ni votre numéro de téléphone. Votre progression et vos réglages (par exemple la langue) sont enregistrés sur votre appareil et, si vous vous connectez à Google Play Jeux, dans le cloud de Google.</li>
-<li><strong>La publicité finance le jeu.</strong> Pour afficher des publicités, nous utilisons l'identifiant publicitaire de votre appareil et des informations de base sur l'appareil. Nous n'affichons de publicités personnalisées qu'avec votre consentement.</li>
-<li><strong>Les statistiques et les rapports de plantage</strong> nous aident à améliorer le jeu. Ils portent sur la façon de jouer et le fonctionnement de l'application, pas sur votre identité.</li>
-<li><strong>Les paiements passent par Google Play.</strong> Nous ne voyons jamais votre numéro de carte ni vos données de paiement.</li>
-<li><strong>Nous ne vendons pas vos données</strong> et ne les utilisons que pour faire fonctionner le jeu, afficher des publicités et l'améliorer.</li>
-<li><strong>Vous pouvez modifier votre consentement à tout moment</strong> dans le jeu : <span class="path">Téléphone › Réglages › Confidentialité et publicités</span>.</li>
-<li><strong>Le jeu n'est pas destiné aux enfants de moins de 13 ans.</strong> Les joueurs de moins de 16 ans ne voient que des publicités non personnalisées.</li>
-<li><strong>Nous n'avons pas accès</strong> à votre position GPS, vos contacts, vos photos, votre appareil photo ni votre micro.</li>
+<li><strong>Tu ne crées pas de compte</strong> et tu ne nous donnes aucune donnée. Le jeu ne demande jamais ton nom, ton adresse e-mail ni ton numéro de téléphone.</li>
+<li><strong>Ta progression et tes réglages sont enregistrés uniquement sur ton appareil.</strong> Nous n'avons pas de serveurs et le jeu ne nous envoie ni données ni statistiques.</li>
+<li><strong>Les publicités sont fournies par Google AdMob.</strong> C'est le seul service tiers du jeu. Les publicités personnalisées ne s'affichent qu'avec ton consentement.</li>
+<li><strong>Tu peux modifier ton consentement à tout moment</strong> dans le jeu : <span class="path">Paramètres › Confidentialité › Confidentialité et publicités</span>.</li>
+<li><strong>Le jeu ne s'adresse pas aux enfants de moins de 13 ans.</strong> Les joueurs de moins de 16 ans ne voient que des publicités non personnalisées.</li>
+<li><strong>Nous ne vendons pas de données.</strong> Le jeu n'a ni achats, ni connexion, ni accès à ta position, tes contacts, tes photos, ta caméra ou ton micro.</li>
 </ul>
-
 <h2 class="display"><span class="n">2</span>Responsable du traitement et contact</h2>
-<p>Le responsable du traitement est <span class="fill" data-fill="company"></span>, éditeur de Five Stars Wanted (« nous »).</p>
-<p>Pour toute question de confidentialité, écrivez à <a class="fill" data-fill="email" data-mail></a>. Nous répondons sous 30 jours et vous prévenons si une demande complexe demande plus de temps. Nous n'avons pas désigné de délégué à la protection des données, la loi ne l'exigeant pas à notre échelle.</p>
-<p>Nos prestataires (par exemple Google et les régies publicitaires) traitent aussi des données. Certains agissent en tant que sous-traitants pour notre compte ; d'autres, notamment les régies pour les publicités personnalisées, en tant que responsables distincts selon leurs propres politiques de confidentialité (section 9).</p>
-
-<h2 class="display"><span class="n">3</span>Quelles données nous traitons et pourquoi</h2>
-<p>Nous ne traitons que les données nécessaires au fonctionnement du jeu, à la publicité, aux achats et à l'amélioration du jeu. Les bases légales découlent de l'article 6, paragraphe 1, du RGPD.</p>
+<p>Le jeu est édité par <strong>Krystian Szydłowski</strong> (« nous »), responsable du traitement des données dans le jeu.</p>
+<p>Pour toute question de confidentialité, écris à <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. Nous répondons sous 30 jours.</p>
+<p>Les données liées aux publicités sont traitées par Google (section 4). Pour les publicités personnalisées, Google agit en tant que responsable distinct selon sa propre politique de confidentialité.</p>
+<h2 class="display"><span class="n">3</span>Données enregistrées par le jeu lui-même</h2>
+<p>Le jeu n'enregistre sur ton appareil que ce dont il a besoin pour fonctionner. <strong>Ces données ne quittent pas ton téléphone</strong> – nous n'y avons pas accès.</p>
 <div class="scroll"><table>
-<thead><tr><th>Données</th><th>Finalité</th><th>Base légale</th><th>Source</th></tr></thead>
+<thead><tr><th>Données</th><th>Pourquoi</th></tr></thead>
 <tbody>
-<tr><td>Progression (missions, argent, voitures) et réglages (langue, commandes, volume)</td><td>Sauvegarde et chargement du jeu</td><td>Exécution du contrat (point b)</td><td>Le jeu, enregistré sur l'appareil</td></tr>
-<tr><td>Identifiant de joueur Play Jeux, pseudo, avatar, sauvegarde cloud, scores</td><td>Sauvegarde cloud, classements, succès</td><td>Exécution du contrat (point b)</td><td>Google Play Jeux, si vous vous connectez</td></tr>
-<tr><td>Identifiant publicitaire (AAID), adresse IP, modèle d'appareil, système, langue, pays approximatif</td><td>Affichage des publicités, limitation de fréquence, lutte contre la fraude publicitaire</td><td>Consentement (point a) pour les publicités personnalisées ; intérêt légitime (point f) pour les publicités non personnalisées et la lutte contre la fraude</td><td>Appareil, SDK publicitaires</td></tr>
-<tr><td>Informations sur les publicités affichées et regardées</td><td>Attribution des récompenses, limites quotidiennes</td><td>Exécution du contrat (point b)</td><td>Le jeu, SDK publicitaires</td></tr>
-<tr><td>Chaîne de consentement (TCF) et réglages de confidentialité</td><td>Mémorisation de vos choix</td><td>Obligation légale (point c)</td><td>Formulaire de consentement dans le jeu</td></tr>
-<tr><td>Tranche d'âge (nous n'enregistrons pas votre date de naissance)</td><td>Choix du type de publicité adapté à l'âge</td><td>Obligation légale (point c)</td><td>Question au premier lancement</td></tr>
-<tr><td>Identifiant de commande, produit, prix, devise, statut, jeton d'achat</td><td>Attribution des objets achetés, restauration des achats, comptabilité</td><td>Exécution du contrat (point b) ; obligation légale (point c) pour les pièces comptables</td><td>Google Play</td></tr>
-<tr><td>Identifiant d'installation, événements de jeu (ex. mission terminée, durée de session), modèle d'appareil, version du jeu</td><td>Statistiques, repérage des missions trop difficiles, équilibrage de l'économie</td><td>Intérêt légitime (point f) – amélioration du jeu</td><td>Firebase Analytics</td></tr>
-<tr><td>Rapports de plantage : état de l'application, modèle d'appareil, système, trace d'erreur</td><td>Correction des bugs</td><td>Intérêt légitime (point f)</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Résultat de la vérification d'intégrité de l'appareil et de l'application</td><td>Protection contre la triche et les versions modifiées du jeu</td><td>Intérêt légitime (point f)</td><td>Google Play Integrity</td></tr>
-<tr><td>Adresse e-mail et contenu du message</td><td>Réponse à votre demande</td><td>Intérêt légitime (point f)</td><td>Vous, quand vous nous écrivez</td></tr>
+<tr><td>Progression (missions, argent, voitures, armes) et réglages (langue, commandes, graphismes, volume)</td><td>Sauvegarde et chargement du jeu</td></tr>
+<tr><td>Tranche d'âge choisie au premier lancement (sans date de naissance)</td><td>Choix du type de publicités adapté à ton âge</td></tr>
+<tr><td>Compteurs de publicités regardées et heure de la dernière publicité</td><td>Récompenses et limites, pour éviter trop de publicités</td></tr>
+<tr><td>Identifiant d'installation aléatoire</td><td>Fonctionnement interne du jeu ; jamais envoyé</td></tr>
 </tbody></table></div>
-<p>Nous ne traitons pas de catégories particulières de données (santé, convictions…), ne collectons pas de localisation précise et ne croisons pas les données du jeu avec d'autres sources pour vous identifier.</p>
-<p>Nous ne prenons aucune décision vous concernant fondée exclusivement sur un traitement automatisé produisant des effets juridiques. La sélection des publicités par les régies constitue un profilage, mais elle n'a lieu qu'avec votre consentement, que vous pouvez retirer.</p>
-
-<h2 class="display"><span class="n">4</span>Publicité et consentement</h2>
-<p>Le jeu est gratuit et financé par la publicité. Nous affichons des publicités récompensées (que vous choisissez de regarder, par exemple pour doubler une récompense de mission), des interstitiels entre les missions et, dans de futures versions, des publicités sur les panneaux du monde du jeu. Nous n'affichons jamais de publicité pendant l'action.</p>
-<h3>Formulaire de consentement</h3>
-<p>Au premier lancement dans l'Espace économique européen, au Royaume-Uni et en Suisse, nous affichons le formulaire de consentement de Google (User Messaging Platform), conforme à l'IAB Transparency &amp; Consent Framework. Vous y décidez si vous acceptez les publicités personnalisées et le traitement par chaque partenaire publicitaire. Vous pouvez aussi refuser : le jeu fonctionne exactement de la même façon, avec des publicités non personnalisées.</p>
-<h3>Publicités personnalisées et non personnalisées</h3>
+<p>Tu peux supprimer ces données dans le jeu (<span class="path">Paramètres › Confidentialité › Recommencer</span>), en effaçant les données de l'application dans les réglages Android ou en désinstallant le jeu. Google enregistre aussi ton choix de consentement sur ton appareil (section 4).</p>
+<h2 class="display"><span class="n">4</span>Publicités (Google AdMob)</h2>
+<p>Le jeu est financé par la publicité : publicités interstitielles (au maximum toutes les quelques minutes, jamais pendant l'action) et publicités avec récompense, que tu regardes uniquement si tu choisis toi-même une récompense. Les publicités sont fournies par <strong>Google AdMob</strong> (Google Ireland Limited ; hors d'Europe, Google LLC) via le SDK Google Mobile Ads.</p>
+<h3>Données collectées par Google</h3>
 <ul>
-<li><strong>Personnalisées</strong> (uniquement avec consentement) : les régies choisissent les publicités selon votre identifiant publicitaire et votre activité dans différentes applications.</li>
-<li><strong>Non personnalisées</strong> : les publicités sont choisies selon le contexte, comme le pays, la langue et le type d'appareil. Même dans ce cas, les régies utilisent des identifiants pour limiter la fréquence, prévenir la fraude et comptabiliser les affichages.</li>
+<li>identifiant publicitaire de l'appareil et identifiant App Set,</li>
+<li>adresse IP et position approximative (pays, région) qui en est déduite,</li>
+<li>informations sur l'appareil et le système : modèle, version d'Android, langue, type de connexion,</li>
+<li>interactions avec les publicités : affichages, clics, visionnages complets,</li>
+<li>données de diagnostic du SDK (p. ex. plantages et performances).</li>
 </ul>
-<h3>Modifier votre choix</h3>
+<p>Finalités : diffusion et mesure des publicités, limitation de la répétition, détection de la fraude publicitaire et, avec ton consentement, publicités adaptées à tes centres d'intérêt. Les données sont chiffrées pendant le transfert.</p>
+<h3>Consentement (Europe, Royaume-Uni, Suisse)</h3>
+<p>Au premier lancement, le jeu affiche le formulaire de consentement de Google (plateforme de gestion du consentement certifiée, conforme au TCF de l'IAB). Tu peux :</p>
 <ul>
-<li>Dans le jeu : <span class="path">Téléphone › Réglages › Confidentialité et publicités</span> rouvre le formulaire de consentement.</li>
-<li>Sous Android : <span class="path">Paramètres › Confidentialité › Annonces</span> (les noms varient selon le fabricant) permet de réinitialiser ou supprimer votre identifiant publicitaire. Une fois supprimé, les régies ne le reçoivent plus.</li>
+<li><strong>accepter</strong> – tu verras des publicités personnalisées (base légale : consentement, art. 6, par. 1, point a du RGPD),</li>
+<li><strong>refuser ou ne choisir que certaines finalités</strong> – tu verras des publicités non personnalisées, choisies selon le contexte (p. ex. pays et langue). Même dans ce cas, Google utilise des données pour compter les affichages, limiter la répétition et lutter contre la fraude (base légale : intérêt légitime, art. 6, par. 1, point f du RGPD).</li>
 </ul>
-<h3>Nombre de publicités</h3>
-<p>Au maximum 20 publicités récompensées et 8 interstitiels par jour, avec des pauses entre eux. Ces compteurs sont enregistrés uniquement sur votre appareil. L'option « Sans pub » supprime les interstitiels et les bannières ; les publicités récompensées restent facultatives.</p>
-<p>Nous ne sommes pas responsables du contenu des sites vers lesquels renvoient les publicités. Après un appui sur une publicité, c'est la politique de confidentialité de l'annonceur qui s'applique.</p>
-
-<h2 class="display"><span class="n">5</span>Achats intégrés et abonnements</h2>
-<p>Vous pouvez acheter notamment l'option « Sans pub », des packs de jetons et de voitures, un passe saisonnier et un abonnement VIP. Tous les paiements sont gérés par Google Play conformément aux <a href="https://policies.google.com/privacy?hl=fr" rel="noopener">Règles de confidentialité de Google</a>. Nous ne recevons ni numéro de carte, ni coordonnées bancaires, ni adresse de facturation.</p>
-<p>Google Play nous transmet l'identifiant de commande, le produit, le prix, la devise, le statut du paiement et le jeton d'achat. Nous vérifions le jeton sur notre serveur (Google Firebase) avant d'attribuer les objets, afin d'éviter la fraude. Cela nous permet aussi de restaurer vos achats après une réinstallation.</p>
-<p>Vous gérez vos abonnements dans l'application Google Play : <span class="path">Profil › Paiements et abonnements › Abonnements</span>. Les remboursements sont traités par Google Play selon ses règles ; pour les objets du jeu, vous pouvez nous écrire.</p>
-<p>Le jeu ne contient pas de coffres à butin payants en argent réel.</p>
-
-<h2 class="display"><span class="n">6</span>Statistiques, rapports de plantage et lutte contre la fraude</h2>
-<p><strong>Firebase Analytics (Google)</strong> nous montre comment le jeu est joué : quelles missions sont trop difficiles, où les joueurs s'arrêtent, la durée des sessions et les emplacements publicitaires utilisés. Les données sont liées à un identifiant d'installation aléatoire, pas à votre nom ni à votre e-mail. Google Signals et le partage de données avec Google à des fins publicitaires sont désactivés.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> nous envoie un rapport lorsque le jeu se fige ou plante : trace d'erreur, modèle d'appareil, versions du système et du jeu, état de l'application au moment du plantage.</p>
-<p><strong>Firebase Remote Config (Google)</strong> nous permet d'ajuster des paramètres du jeu, comme les récompenses ou les limites de publicité, sans publier de nouvelle version. Il utilise l'identifiant d'installation.</p>
-<p><strong>Google Play Integrity</strong> vérifie que le jeu provient de Google Play et fonctionne sur un appareil non modifié. Cela protège les joueurs honnêtes contre les tricheurs et nous protège contre les abus d'achat.</p>
-<p>Les statistiques et rapports de plantage reposent sur notre intérêt légitime (amélioration et sécurité du jeu). Vous pouvez vous y opposer dans <span class="path">Téléphone › Réglages › Statistiques de jeu</span> : Firebase Analytics est alors désactivé sur votre appareil. Les rapports de plantage restent actifs, car sans eux nous ne pouvons pas corriger les bugs, mais vous pouvez aussi vous y opposer en nous écrivant.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Jeux, sauvegarde cloud, classements et partage</h2>
-<p>La connexion à <strong>Google Play Jeux</strong> est facultative. Si vous vous connectez, nous recevons votre identifiant de joueur, votre pseudo et votre avatar. Nous les utilisons pour la sauvegarde cloud (pour retrouver votre progression sur un nouveau téléphone), les succès et les classements des courses. Les autres joueurs voient votre pseudo et votre score dans les classements. Vous gérez la visibilité de votre profil dans l'application Google Play Jeux.</p>
-<p>Sans connexion, votre progression n'est enregistrée que sur votre appareil et disparaît à la désinstallation.</p>
-<p>Vous partagez les photos et vidéos de la galerie du téléphone du jeu via le menu de partage standard d'Android. Les fichiers vont là où vous les envoyez. Nous ne les recevons pas.</p>
-<p>Le jeu n'a ni chat ni communication entre joueurs.</p>
-
-<h2 class="display"><span class="n">8</span>Enfants et âge des joueurs</h2>
-<p>Five Stars Wanted est un jeu d'action à la violence cartoon, destiné aux joueurs de 13 ans et plus et classé 12+ sur Google Play. Il ne s'adresse pas aux enfants et ne fait pas partie du programme Google Play pour les familles.</p>
-<p>Au premier lancement, nous demandons votre tranche d'âge. Nous n'enregistrons sur l'appareil que le résultat, pas votre date de naissance.</p>
+<p>Tu peux modifier ou retirer ton choix à tout moment : <span class="path">Paramètres › Confidentialité › Confidentialité et publicités</span>. La liste des partenaires technologiques publicitaires de Google est disponible dans le formulaire de consentement.</p>
+<h3>Tes outils dans Android et chez Google</h3>
+<p>Dans les réglages Android (<span class="path">Paramètres › Google › Annonces</span> ou <span class="path">Confidentialité › Annonces</span>), tu peux réinitialiser ou supprimer ton identifiant publicitaire. Tu gères la personnalisation des annonces Google dans <a href="https://myadcenter.google.com/">Mon centre publicitaire</a>. Pour en savoir plus sur l'utilisation des données des applications partenaires par Google : <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>Tu télécharges et mets à jour le jeu via Google Play. Le jeu peut vérifier sur Google Play si une nouvelle version est disponible et proposer une mise à jour – cela est entièrement géré par l'application Play Store. Google traite alors des données conformément aux <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>.</p>
+<p>Dans la Play Console, Google Play ne nous fournit que des statistiques agrégées (p. ex. nombre d'installations, notes) et des rapports de plantage anonymes si tu as activé le partage des données de diagnostic dans Android. Ils ne nous permettent pas de t'identifier.</p>
+<h2 class="display"><span class="n">6</span>Enfants et âge des joueurs</h2>
+<p>Le jeu est destiné aux joueurs de 13 ans et plus. Au premier lancement, nous demandons ta tranche d'âge avant de lancer les publicités :</p>
 <ul>
-<li><strong>16 ans et plus :</strong> vous pouvez accepter les publicités personnalisées dans le formulaire de consentement.</li>
-<li><strong>13 à 15 ans :</strong> conformément à l'article 8 du RGPD et au seuil de 16 ans qui nous est applicable, nous ne demandons pas de consentement aux publicités personnalisées. Nous signalons les demandes publicitaires comme « sous l'âge du consentement » : vous ne voyez que des publicités non personnalisées.</li>
-<li><strong>Moins de 13 ans :</strong> nous indiquons que le jeu n'est pas destiné à cette tranche d'âge. Si le jeu est tout de même utilisé, nous signalons les demandes comme « destinées aux enfants », n'affichons que des publicités non personnalisées adaptées aux enfants et désactivons les statistiques de jeu.</li>
+<li><strong>moins de 13 ans</strong> – les demandes de publicité sont marquées comme destinées aux enfants ; publicités uniquement non personnalisées et adaptées aux enfants,</li>
+<li><strong>13–15 ans</strong> – les demandes sont marquées comme concernant une personne n'ayant pas l'âge du consentement ; publicités uniquement non personnalisées,</li>
+<li><strong>16 ans et plus</strong> – publicités selon ton choix dans le formulaire de consentement.</li>
 </ul>
-<p>Si vous êtes parent ou tuteur et pensez que votre enfant nous a transmis des données, écrivez-nous. Nous les supprimerons.</p>
-
-<h2 class="display"><span class="n">9</span>Destinataires et transferts hors de l'EEE</h2>
-<p>Nous ne partageons des données qu'avec les acteurs nécessaires au fonctionnement du jeu. Nous ne vendons pas de données.</p>
-<div class="scroll"><table>
-<thead><tr><th>Destinataire</th><th>Service</th><th>Rôle</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublin, Irlande)</td><td>Firebase Analytics, Crashlytics, Remote Config, serveur de vérification des achats</td><td>Sous-traitant pour notre compte</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (paiements, Play Jeux, Play Integrity)</td><td>Responsable distinct des services Google Play</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob et médiation publicitaire</td><td>Sous-traitant pour les publicités non personnalisées ; responsable distinct pour les publicités personnalisées</td></tr>
-<tr><td>Partenaires publicitaires : AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Affichage des publicités</td><td>Responsables distincts, sur la base de votre consentement ou de l'intérêt légitime indiqué dans le formulaire de consentement</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Gestion de la correspondance</td><td>Fournisseur de messagerie</td></tr>
-<tr><td>Autorités publiques</td><td>Uniquement si la loi l'exige</td><td>Responsable distinct</td></tr>
-</tbody></table></div>
-<p>La liste à jour des partenaires publicitaires, avec les liens vers leurs politiques de confidentialité, figure dans le formulaire de consentement (<span class="path">Téléphone › Réglages › Confidentialité et publicités</span>). Google explique l'utilisation des données des applications partenaires sur <a href="https://policies.google.com/technologies/partner-sites?hl=fr" rel="noopener">cette page</a>, et Firebase sur sa <a href="https://firebase.google.com/support/privacy" rel="noopener">page de confidentialité</a>.</p>
-<p>Certains destinataires traitent des données hors de l'Espace économique européen, principalement aux États-Unis. Les transferts reposent sur la décision de la Commission européenne relative au EU-US Data Privacy Framework (pour les entreprises certifiées comme Google) ou sur les clauses contractuelles types approuvées par la Commission européenne. Vous pouvez obtenir une copie de ces garanties en nous écrivant.</p>
-
-<h2 class="display"><span class="n">10</span>Durée de conservation</h2>
-<div class="scroll"><table>
-<thead><tr><th>Données</th><th>Durée</th></tr></thead>
-<tbody>
-<tr><td>Sauvegarde et réglages sur l'appareil</td><td>Jusqu'à la désinstallation du jeu ou l'effacement des données de l'application</td></tr>
-<tr><td>Sauvegarde cloud Play Jeux</td><td>Jusqu'à ce que vous la supprimiez dans Google Play Jeux ou nous demandiez de la supprimer</td></tr>
-<tr><td>Événements Firebase Analytics</td><td>14 mois, puis seules des statistiques agrégées sont conservées</td></tr>
-<tr><td>Rapports de plantage Crashlytics</td><td>90 jours, après quoi Google commence à les supprimer</td></tr>
-<tr><td>Données d'achat</td><td>Pendant la durée exigée par le droit fiscal et comptable, généralement 5 ans à compter de la fin de l'année d'achat</td></tr>
-<tr><td>Réglages de consentement</td><td>Jusqu'à leur modification ou la désinstallation du jeu</td></tr>
-<tr><td>Correspondance avec nous</td><td>2 ans après la clôture de la demande</td></tr>
-<tr><td>Données détenues par les régies</td><td>Selon la politique de confidentialité de chaque régie</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Vos droits</h2>
-<p>En vertu du RGPD, vous disposez d'un droit :</p>
+<p>Nous limitons le contenu publicitaire aux catégories adaptées aux adolescents. Si tu es parent et as des questions, écris-nous.</p>
+<h2 class="display"><span class="n">7</span>Destinataires et transferts hors de l'EEE</h2>
+<p>Le seul destinataire des données du jeu est Google (Google Ireland Limited et Google LLC aux États-Unis), dans la mesure décrite aux sections 4 et 5. Google peut transférer des données hors de l'Espace économique européen, y compris vers les États-Unis, sur la base de la décision de la Commission européenne relative au EU-US Data Privacy Framework et de clauses contractuelles types.</p>
+<p>Nous pouvons aussi communiquer des données aux autorités publiques lorsque la loi l'exige.</p>
+<h2 class="display"><span class="n">8</span>Durée de conservation</h2>
 <ul>
-<li>d'<strong>accès</strong> à vos données et d'en obtenir une copie,</li>
-<li>de <strong>rectification</strong> des données inexactes,</li>
-<li>d'<strong>effacement</strong> (« droit à l'oubli »),</li>
-<li>de <strong>limitation</strong> du traitement,</li>
-<li>à la <strong>portabilité</strong> des données traitées sur la base d'un contrat ou du consentement,</li>
-<li>d'<strong>opposition</strong> aux traitements fondés sur l'intérêt légitime, y compris les statistiques,</li>
-<li>de <strong>retrait du consentement</strong> à tout moment, sans remettre en cause la licéité du traitement effectué avant le retrait.</li>
+<li>données du jeu sur ton appareil – jusqu'à la réinitialisation de la progression, l'effacement des données de l'application ou la désinstallation du jeu,</li>
+<li>données publicitaires – par Google selon ses règles de conservation,</li>
+<li>correspondance avec nous – jusqu'au traitement de la demande, 2 ans au maximum.</li>
 </ul>
-<p>Le plus simple est de passer par le jeu : modifiez votre consentement dans <span class="path">Téléphone › Réglages › Confidentialité et publicités</span> et effacez votre progression sur l'appareil avec <span class="path">Recommencer</span> ou en désinstallant le jeu. Pour toute autre demande, écrivez à <a class="fill" data-fill="email" data-mail></a>. Comme nous ne connaissons ni votre nom ni votre e-mail via le jeu, nous pourrons vous demander votre identifiant d'installation, affiché dans <span class="path">Téléphone › Réglages › Identifiant d'installation</span>, uniquement pour retrouver vos données.</p>
-<p>Vous pouvez également introduire une réclamation auprès d'une autorité de contrôle. La nôtre est le Président de l'Office polonais de protection des données personnelles (UODO), ul. Stawki 2, 00-193 Varsovie, Pologne, <a href="https://uodo.gov.pl/en" rel="noopener">uodo.gov.pl</a>. Vous pouvez aussi vous adresser à l'autorité de votre pays (en France, la CNIL).</p>
-
-<h2 class="display"><span class="n">12</span>Autorisations de l'application</h2>
-<div class="scroll"><table>
-<thead><tr><th>Autorisation</th><th>Utilité</th></tr></thead>
-<tbody>
-<tr><td>Accès à Internet et à l'état du réseau</td><td>Publicités, achats, sauvegarde cloud, statistiques</td></tr>
-<tr><td>Identifiant publicitaire (AD_ID) et autorisations publicitaires Android (Privacy Sandbox) ajoutées par les SDK publicitaires</td><td>Affichage et comptabilisation des publicités</td></tr>
-<tr><td>Facturation Google Play (BILLING)</td><td>Achats intégrés</td></tr>
-<tr><td>Vibreur</td><td>Vibrations lors des collisions (désactivables dans les réglages du jeu)</td></tr>
-</tbody></table></div>
-<p>Le jeu ne demande pas l'accès à votre position, vos contacts, vos photos et fichiers, votre appareil photo ni votre micro.</p>
-
-<h2 class="display"><span class="n">13</span>Joueurs hors de l'Union européenne</h2>
-<p>Nous appliquons les mêmes règles aux joueurs du monde entier.</p>
-<p><strong>Californie et autres États américains</strong> dotés de lois sur la vie privée : nous ne vendons pas de données contre de l'argent. Le partage de l'identifiant publicitaire avec les régies pour des publicités personnalisées peut être considéré par ces lois comme une « vente » ou un « partage » à des fins de publicité comportementale. Vous pouvez vous y opposer dans <span class="path">Téléphone › Réglages › Confidentialité et publicités</span> ou en supprimant votre identifiant publicitaire dans les paramètres Android. Vous avez le droit d'accéder à vos données, de les supprimer et de les corriger, sans subir de traitement défavorable.</p>
-<p><strong>Royaume-Uni :</strong> vous disposez des droits prévus par l'UK GDPR, équivalents à ceux de la section 11, et pouvez saisir l'ICO.</p>
-<p><strong>Brésil :</strong> nous traitons les données conformément à la LGPD (loi 13.709/2018), sur des bases correspondant à celles de la section 3. Vous avez notamment le droit à la confirmation du traitement, à l'accès, à la correction, à l'anonymisation ou à la suppression, à la portabilité, à l'information sur les destinataires et au retrait du consentement. Vous pouvez saisir l'ANPD.</p>
-
-<h2 class="display"><span class="n">14</span>Sécurité, modifications, langues et contact</h2>
-<p>La sauvegarde du jeu sur votre appareil est chiffrée et protégée par une somme de contrôle. Les connexions avec nos prestataires sont chiffrées (HTTPS). Seules les personnes autorisées accèdent aux consoles Firebase, AdMob et Google Play, protégées par une authentification à deux facteurs.</p>
-<p>Nous pouvons mettre à jour cette politique, par exemple en ajoutant une fonctionnalité ou un partenaire publicitaire. La version à jour est toujours disponible sur <a class="fill" data-fill="policyUrl" data-link></a> et dans le jeu dans <span class="path">Téléphone › Réglages › Confidentialité et publicités</span>. Nous vous informerons des changements importants dans le jeu et vous redemanderons votre consentement si nécessaire.</p>
-<p>Cette politique est disponible en polonais, anglais, allemand, français, espagnol et portugais. En cas de divergence entre les versions, la version polonaise prévaut.</p>
-<p>Contact : <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Tes droits</h2>
+<p>Tu as le droit d'accéder à tes données, de les rectifier, de les effacer, d'en limiter le traitement, à la portabilité, de t'opposer au traitement fondé sur l'intérêt légitime et de retirer ton consentement à tout moment (sans effet sur le traitement antérieur).</p>
+<p>Comme les données du jeu se trouvent uniquement sur ton appareil, le plus rapide est de les supprimer toi-même (section 3). Pour les données publicitaires, utilise les réglages de consentement du jeu, les réglages Android et les outils de Google (section 4). Tu peux aussi nous écrire.</p>
+<p>Tu as le droit d'introduire une réclamation auprès d'une autorité de contrôle – en Pologne, le Président de l'Office de protection des données personnelles (ul. Stawki 2, 00-193 Varsovie, uodo.gov.pl) – ou auprès de l'autorité de ton pays de résidence (en France, la CNIL).</p>
+<h2 class="display"><span class="n">10</span>Autorisations de l'application</h2>
+<p>Le jeu n'utilise que les autorisations nécessaires aux publicités et au jeu : accès à Internet et à l'état du réseau (chargement des publicités), identifiant publicitaire (AD_ID, ajouté par le SDK Google Mobile Ads) et vibration (effets de jeu, désactivable dans les réglages). Le jeu ne demande jamais ta position, tes contacts, tes photos, tes fichiers, ta caméra ni ton micro.</p>
+<h2 class="display"><span class="n">11</span>Joueurs hors de l'Union européenne</h2>
+<p>Nous appliquons cette politique aux joueurs du monde entier. Nous ne vendons pas de données personnelles et ne les partageons pas contre rémunération. Les résidents notamment de Californie, du Royaume-Uni et du Brésil peuvent exercer leurs droits prévus par la loi locale (p. ex. CCPA/CPRA, UK GDPR, LGPD) en nous écrivant ou en utilisant les outils de la section 4. Hors d'Europe, le formulaire de consentement peut ne pas apparaître – tu peux alors désactiver la personnalisation des annonces dans les réglages Android.</p>
+<h2 class="display"><span class="n">12</span>Modifications, versions linguistiques et contact</h2>
+<p>Nous pouvons mettre à jour cette politique, par exemple si nous ajoutons de nouvelles fonctionnalités ou de nouveaux services. La version actuelle se trouve toujours à l'adresse <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a>, et nous annoncerons les changements importants dans le jeu. La politique existe en 6 langues ; en cas de divergence, la version polonaise prévaut.</p>
+<p>Contact : <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
+
 <article data-lang="es" lang="es">
 <h1 class="display">Política de privacidad</h1>
-<p class="meta">Five Stars Wanted · vigente desde el <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">Esta política explica qué datos trata el juego para móviles Five Stars Wanted para Android, con qué fin y qué derechos tienes. Se aplica a todo el juego, todos los distritos, modos y actualizaciones, y a la página del juego en Google Play.</p>
-
-<h2 class="display"><span class="n">1</span>Lo más importante</h2>
+<p class="meta">Five Stars Wanted · vigente desde el <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">Esta política explica qué datos trata el juego para móviles Five Stars Wanted para Android, quién los trata y qué derechos tienes.</p>
+<h2 class="display"><span class="n">1</span>Lo esencial en pocas palabras</h2>
 <ul class="summary">
-<li><strong>No creas una cuenta con nosotros.</strong> El juego nunca te pide tu nombre, correo electrónico ni número de teléfono. Tu progreso y tus ajustes (por ejemplo, el idioma) se guardan en tu dispositivo y, si inicias sesión en Google Play Juegos, también en la nube de Google.</li>
-<li><strong>La publicidad financia el juego.</strong> Para mostrar anuncios usamos el ID de publicidad de tu dispositivo y datos básicos del dispositivo. Solo mostramos anuncios personalizados con tu consentimiento.</li>
-<li><strong>Las estadísticas y los informes de errores</strong> nos ayudan a mejorar el juego. Se refieren a cómo se juega y cómo funciona la app, no a quién eres.</li>
-<li><strong>Los pagos los gestiona Google Play.</strong> Nunca vemos el número de tu tarjeta ni tus datos de pago.</li>
-<li><strong>No vendemos tus datos</strong> y solo los usamos para hacer funcionar el juego, mostrar anuncios y mejorarlo.</li>
-<li><strong>Puedes cambiar tu consentimiento en cualquier momento</strong> en el juego: <span class="path">Teléfono › Ajustes › Privacidad y anuncios</span>.</li>
-<li><strong>El juego no está pensado para menores de 13 años.</strong> Los jugadores menores de 16 solo ven anuncios no personalizados.</li>
-<li><strong>No tenemos acceso</strong> a tu ubicación GPS, contactos, fotos, cámara ni micrófono.</li>
+<li><strong>No creas ninguna cuenta</strong> ni nos das datos. El juego nunca pide tu nombre, correo electrónico ni número de teléfono.</li>
+<li><strong>Tu progreso y tus ajustes se guardan solo en tu dispositivo.</strong> No tenemos servidores y el juego no nos envía datos ni estadísticas.</li>
+<li><strong>Los anuncios los sirve Google AdMob.</strong> Es el único servicio externo del juego. Los anuncios personalizados solo aparecen con tu consentimiento.</li>
+<li><strong>Puedes cambiar tu consentimiento en cualquier momento</strong> en el juego: <span class="path">Ajustes › Privacidad › Privacidad y anuncios</span>.</li>
+<li><strong>El juego no está dirigido a menores de 13 años.</strong> Los jugadores menores de 16 solo ven anuncios no personalizados.</li>
+<li><strong>No vendemos datos.</strong> El juego no tiene compras, inicio de sesión ni acceso a tu ubicación, contactos, fotos, cámara o micrófono.</li>
 </ul>
-
 <h2 class="display"><span class="n">2</span>Responsable del tratamiento y contacto</h2>
-<p>El responsable del tratamiento es <span class="fill" data-fill="company"></span>, editor de Five Stars Wanted («nosotros»).</p>
-<p>Para cuestiones de privacidad, escribe a <a class="fill" data-fill="email" data-mail></a>. Respondemos en un plazo de 30 días y te avisamos si una solicitud compleja necesita más tiempo. No hemos designado un delegado de protección de datos porque, a nuestra escala, la ley no lo exige.</p>
-<p>Nuestros proveedores (como Google y las redes publicitarias) también tratan datos. Algunos actúan como encargados del tratamiento por cuenta nuestra; otros, sobre todo las redes publicitarias con anuncios personalizados, como responsables independientes según sus propias políticas de privacidad (sección 9).</p>
-
-<h2 class="display"><span class="n">3</span>Qué datos tratamos y por qué</h2>
-<p>Solo tratamos los datos necesarios para que funcione el juego, para la publicidad, las compras y la mejora del juego. Las bases jurídicas se derivan del art. 6.1 del RGPD.</p>
+<p>El juego lo publica <strong>Krystian Szydłowski</strong> («nosotros»), responsable del tratamiento de datos en el juego.</p>
+<p>Para cuestiones de privacidad, escribe a <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. Respondemos en un plazo de 30 días.</p>
+<p>Los datos relacionados con los anuncios los trata Google (sección 4). En los anuncios personalizados, Google actúa como responsable independiente según su propia política de privacidad.</p>
+<h2 class="display"><span class="n">3</span>Datos que guarda el propio juego</h2>
+<p>El juego guarda en tu dispositivo solo lo que necesita para funcionar. <strong>Estos datos no salen de tu teléfono</strong>: no tenemos acceso a ellos.</p>
 <div class="scroll"><table>
-<thead><tr><th>Datos</th><th>Finalidad</th><th>Base jurídica</th><th>Origen</th></tr></thead>
+<thead><tr><th>Datos</th><th>Para qué</th></tr></thead>
 <tbody>
-<tr><td>Progreso (misiones, dinero, autos) y ajustes (idioma, controles, volumen)</td><td>Guardar y cargar la partida</td><td>Ejecución de un contrato (letra b)</td><td>El juego, guardado en el dispositivo</td></tr>
-<tr><td>ID de jugador de Play Juegos, apodo, avatar, guardado en la nube, puntuaciones</td><td>Guardado en la nube, clasificaciones, logros</td><td>Ejecución de un contrato (letra b)</td><td>Google Play Juegos, si inicias sesión</td></tr>
-<tr><td>ID de publicidad (AAID), dirección IP, modelo de dispositivo, sistema, idioma, país aproximado</td><td>Mostrar anuncios, limitar su frecuencia, prevenir el fraude publicitario</td><td>Consentimiento (letra a) para anuncios personalizados; interés legítimo (letra f) para anuncios no personalizados y prevención del fraude</td><td>Dispositivo, SDK publicitarios</td></tr>
-<tr><td>Información sobre anuncios mostrados y vistos</td><td>Dar recompensas, límites diarios de anuncios</td><td>Ejecución de un contrato (letra b)</td><td>El juego, SDK publicitarios</td></tr>
-<tr><td>Cadena de consentimiento (TCF) y ajustes de privacidad</td><td>Recordar tus elecciones</td><td>Obligación legal (letra c)</td><td>Formulario de consentimiento en el juego</td></tr>
-<tr><td>Rango de edad (no guardamos tu fecha de nacimiento)</td><td>Elegir el tipo de anuncios adecuado a la edad</td><td>Obligación legal (letra c)</td><td>Pregunta al abrir el juego por primera vez</td></tr>
-<tr><td>ID de pedido, producto, precio, moneda, estado, token de compra</td><td>Entregar los objetos comprados, restaurar compras, contabilidad</td><td>Ejecución de un contrato (letra b); obligación legal (letra c) para documentos contables</td><td>Google Play</td></tr>
-<tr><td>ID de instalación de la app, eventos del juego (p. ej., misión completada, duración de la sesión), modelo de dispositivo, versión del juego</td><td>Estadísticas, detectar misiones demasiado difíciles, equilibrar la economía</td><td>Interés legítimo (letra f): mejorar el juego</td><td>Firebase Analytics</td></tr>
-<tr><td>Informes de errores: estado de la app, modelo de dispositivo, sistema, traza del error</td><td>Corregir errores</td><td>Interés legítimo (letra f)</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Resultado de la verificación de integridad del dispositivo y la app</td><td>Protección frente a trampas y versiones modificadas del juego</td><td>Interés legítimo (letra f)</td><td>Google Play Integrity</td></tr>
-<tr><td>Correo electrónico y contenido del mensaje</td><td>Responder a tu solicitud</td><td>Interés legítimo (letra f)</td><td>Tú, cuando nos escribes</td></tr>
+<tr><td>Progreso (misiones, dinero, autos, armas) y ajustes (idioma, controles, gráficos, volumen)</td><td>Guardar y cargar la partida</td></tr>
+<tr><td>Franja de edad elegida en el primer inicio (sin fecha de nacimiento)</td><td>Elegir el tipo de anuncios adecuado a tu edad</td></tr>
+<tr><td>Contadores de anuncios vistos y hora del último anuncio</td><td>Recompensas y límites, para que no haya demasiados anuncios</td></tr>
+<tr><td>Identificador de instalación aleatorio</td><td>Funcionamiento interno del juego; nunca se envía</td></tr>
 </tbody></table></div>
-<p>No tratamos categorías especiales de datos (como salud o creencias), no recogemos tu ubicación precisa y no combinamos los datos del juego con otras fuentes para identificarte.</p>
-<p>No tomamos decisiones sobre ti basadas únicamente en tratamientos automatizados que produzcan efectos jurídicos. La selección de anuncios por parte de las redes publicitarias es una elaboración de perfiles, pero solo ocurre con tu consentimiento, que puedes retirar.</p>
-
-<h2 class="display"><span class="n">4</span>Publicidad y consentimiento</h2>
-<p>El juego es gratuito y se financia con publicidad. Mostramos anuncios con recompensa (que ves si quieres, por ejemplo, para duplicar la recompensa de una misión), anuncios a pantalla completa entre misiones y, en futuras versiones, anuncios en vallas del mundo del juego. Nunca mostramos anuncios en plena acción.</p>
-<h3>Formulario de consentimiento</h3>
-<p>Al abrir el juego por primera vez en el Espacio Económico Europeo, el Reino Unido y Suiza, mostramos el formulario de consentimiento de Google (User Messaging Platform), conforme al IAB Transparency &amp; Consent Framework. En él decides si aceptas los anuncios personalizados y el tratamiento por parte de cada socio publicitario. También puedes rechazarlo: el juego funciona exactamente igual, con anuncios no personalizados.</p>
-<h3>Anuncios personalizados y no personalizados</h3>
+<p>Puedes borrar estos datos en el juego (<span class="path">Ajustes › Privacidad › Empezar de nuevo</span>), borrando los datos de la aplicación en los ajustes de Android o desinstalando el juego. Google también guarda en tu dispositivo tu elección sobre el consentimiento (sección 4).</p>
+<h2 class="display"><span class="n">4</span>Anuncios (Google AdMob)</h2>
+<p>El juego se financia con anuncios: intersticiales (como mucho cada pocos minutos, nunca durante la acción) y bonificados, que solo ves si eliges tú mismo una recompensa. Los anuncios los proporciona <strong>Google AdMob</strong> (Google Ireland Limited; fuera de Europa, Google LLC) mediante el SDK de Google Mobile Ads.</p>
+<h3>Qué datos recoge Google</h3>
 <ul>
-<li><strong>Personalizados</strong> (solo con consentimiento): las redes publicitarias eligen los anuncios según tu ID de publicidad y tu actividad en distintas apps.</li>
-<li><strong>No personalizados</strong>: los anuncios se eligen según el contexto, como el país, el idioma y el tipo de dispositivo. Aun así, las redes usan identificadores para limitar la frecuencia, prevenir el fraude y contabilizar las impresiones.</li>
+<li>el ID de publicidad del dispositivo y el ID de conjunto de apps (App Set ID),</li>
+<li>la dirección IP y la ubicación aproximada (país, región) derivada de ella,</li>
+<li>información del dispositivo y del sistema: modelo, versión de Android, idioma, tipo de conexión,</li>
+<li>interacciones con anuncios: impresiones, clics, visualizaciones completas,</li>
+<li>datos de diagnóstico del SDK (p. ej., fallos y rendimiento).</li>
 </ul>
-<h3>Cómo cambiar tu elección</h3>
+<p>Finalidades: mostrar y medir anuncios, limitar su repetición, detectar el fraude publicitario y, con tu consentimiento, adaptar los anuncios a tus intereses. Los datos se cifran durante la transmisión.</p>
+<h3>Consentimiento (Europa, Reino Unido, Suiza)</h3>
+<p>En el primer inicio, el juego muestra el formulario de consentimiento de Google (plataforma de gestión del consentimiento certificada, conforme al TCF de IAB). Puedes:</p>
 <ul>
-<li>En el juego: <span class="path">Teléfono › Ajustes › Privacidad y anuncios</span> vuelve a abrir el formulario de consentimiento.</li>
-<li>En Android: en <span class="path">Ajustes › Privacidad › Anuncios</span> (los nombres varían según el fabricante) puedes restablecer o eliminar tu ID de publicidad. Una vez eliminado, las redes publicitarias no lo reciben.</li>
+<li><strong>aceptar</strong>: verás anuncios personalizados (base jurídica: consentimiento, art. 6.1.a del RGPD),</li>
+<li><strong>rechazar o elegir solo algunas finalidades</strong>: verás anuncios no personalizados, elegidos según el contexto (p. ej., país e idioma). Incluso entonces Google usa datos para contar impresiones, limitar la frecuencia y evitar el fraude (base jurídica: interés legítimo, art. 6.1.f del RGPD).</li>
 </ul>
-<h3>Cuántos anuncios mostramos</h3>
-<p>Como máximo 20 anuncios con recompensa y 8 a pantalla completa al día, con pausas entre ellos. Estos contadores se guardan solo en tu dispositivo. La opción «Sin anuncios» elimina los anuncios a pantalla completa y los banners; los anuncios con recompensa siguen siendo opcionales.</p>
-<p>No somos responsables del contenido de los sitios a los que llevan los anuncios. Al tocar un anuncio, se aplica la política de privacidad del anunciante.</p>
-
-<h2 class="display"><span class="n">5</span>Compras en el juego y suscripciones</h2>
-<p>En el juego puedes comprar, entre otras cosas, la opción «Sin anuncios», paquetes de fichas y de autos, un pase de temporada y una suscripción VIP. Todos los pagos los gestiona Google Play conforme a la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">Política de Privacidad de Google</a>. No recibimos el número de tarjeta, los datos bancarios ni la dirección de facturación.</p>
-<p>Google Play nos envía el ID del pedido, el producto, el precio, la moneda, el estado del pago y el token de compra. Verificamos el token en nuestro servidor (Google Firebase) antes de entregar los objetos, para evitar fraudes. Así también podemos restaurar tus compras si reinstalas el juego.</p>
-<p>Las suscripciones se gestionan en la app de Google Play: <span class="path">Perfil › Pagos y suscripciones › Suscripciones</span>. Los reembolsos los tramita Google Play según sus normas; para los objetos del juego puedes escribirnos.</p>
-<p>El juego no tiene cajas de botín con dinero real.</p>
-
-<h2 class="display"><span class="n">6</span>Estadísticas, informes de errores y prevención del fraude</h2>
-<p><strong>Firebase Analytics (Google)</strong> nos muestra cómo se juega: qué misiones son demasiado difíciles, dónde dejan de jugar los jugadores, cuánto duran las sesiones y qué espacios publicitarios se usan. Los datos están vinculados a un ID de instalación aleatorio, no a tu nombre ni a tu correo. Google Signals y el intercambio de datos con Google con fines publicitarios están desactivados.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> nos envía un informe cuando el juego se bloquea o se cierra con un error: traza del error, modelo de dispositivo, versión del sistema y del juego y estado de la app en ese momento.</p>
-<p><strong>Firebase Remote Config (Google)</strong> nos permite ajustar parámetros del juego, como recompensas o límites de anuncios, sin publicar una nueva versión. Usa el ID de instalación.</p>
-<p><strong>Google Play Integrity</strong> comprueba que el juego procede de Google Play y funciona en un dispositivo sin modificar. Así protegemos a los jugadores honestos de los tramposos y a nosotros de abusos en las compras.</p>
-<p>Basamos las estadísticas y los informes de errores en nuestro interés legítimo (mejorar el juego y su seguridad). Puedes oponerte en <span class="path">Teléfono › Ajustes › Estadísticas del juego</span>, lo que desactiva Firebase Analytics en tu dispositivo. Los informes de errores siguen activos porque sin ellos no podemos corregir fallos, pero también puedes oponerte a ellos escribiéndonos.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Juegos, guardado en la nube, clasificaciones y compartir</h2>
-<p>Iniciar sesión en <strong>Google Play Juegos</strong> es opcional. Si lo haces, recibimos tu ID de jugador, tu apodo y tu avatar. Los usamos para el guardado en la nube (para llevar tu progreso a un teléfono nuevo), los logros y las clasificaciones de carreras. Otros jugadores ven tu apodo y tu puntuación en las clasificaciones. La visibilidad de tu perfil se controla en la app Google Play Juegos.</p>
-<p>Sin iniciar sesión, tu progreso se guarda solo en tu dispositivo y se pierde al desinstalar el juego.</p>
-<p>Las fotos y los clips de la galería del teléfono del juego se comparten mediante el menú estándar de Android. Los archivos van a donde tú los envíes. Nosotros no los recibimos.</p>
-<p>El juego no tiene chat ni comunicación entre jugadores.</p>
-
-<h2 class="display"><span class="n">8</span>Menores y edad de los jugadores</h2>
-<p>Five Stars Wanted es un juego de acción con violencia de dibujos animados, pensado para jugadores a partir de 13 años y clasificado 12+ en Google Play. No está dirigido a niños y no forma parte del programa Google Play para familias.</p>
-<p>Al abrir el juego por primera vez te preguntamos tu rango de edad. En el dispositivo solo guardamos el resultado, no tu fecha de nacimiento.</p>
+<p>Puedes cambiar o retirar tu elección en cualquier momento: <span class="path">Ajustes › Privacidad › Privacidad y anuncios</span>. La lista de socios de tecnología publicitaria de Google está disponible en el formulario de consentimiento.</p>
+<h3>Tus herramientas en Android y en Google</h3>
+<p>En los ajustes de Android (<span class="path">Ajustes › Google › Anuncios</span> o <span class="path">Privacidad › Anuncios</span>) puedes restablecer o eliminar tu ID de publicidad. La personalización de los anuncios de Google se gestiona en <a href="https://myadcenter.google.com/">Mi Centro de Anuncios</a>. Más información sobre cómo usa Google los datos de las apps asociadas: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>Descargas y actualizas el juego a través de Google Play. El juego puede comprobar en Google Play si hay una versión más reciente y ofrecer la actualización; de ello se encarga por completo la app Play Store. Google trata datos para ello según la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+<p>En Play Console, Google Play solo nos facilita estadísticas agregadas (p. ej., número de instalaciones, valoraciones) e informes de fallos anónimos si tienes activado el envío de datos de diagnóstico en Android. No nos permiten identificarte.</p>
+<h2 class="display"><span class="n">6</span>Menores y edad de los jugadores</h2>
+<p>El juego está pensado para jugadores de 13 años o más. En el primer inicio preguntamos tu franja de edad antes de activar los anuncios:</p>
 <ul>
-<li><strong>16 años o más:</strong> puedes aceptar los anuncios personalizados en el formulario de consentimiento.</li>
-<li><strong>13 a 15 años:</strong> conforme al art. 8 del RGPD y al umbral de 16 años que nos resulta aplicable, no pedimos consentimiento para anuncios personalizados. Marcamos las solicitudes de anuncios como «por debajo de la edad de consentimiento», así que solo ves anuncios no personalizados.</li>
-<li><strong>Menos de 13 años:</strong> te informamos de que el juego no está pensado para esta edad. Si aun así se usa, marcamos las solicitudes como «dirigidas a niños», mostramos solo anuncios no personalizados aptos para niños y desactivamos las estadísticas del juego.</li>
+<li><strong>menos de 13 años</strong>: las solicitudes de anuncios se marcan como dirigidas a niños; anuncios solo no personalizados y aptos para niños,</li>
+<li><strong>13–15 años</strong>: las solicitudes se marcan como de un usuario por debajo de la edad de consentimiento; anuncios solo no personalizados,</li>
+<li><strong>16 años o más</strong>: anuncios según tu elección en el formulario de consentimiento.</li>
 </ul>
-<p>Si eres madre, padre o tutor y crees que tu hijo nos ha facilitado datos, escríbenos y los eliminaremos.</p>
-
-<h2 class="display"><span class="n">9</span>Destinatarios y transferencias fuera del EEE</h2>
-<p>Solo compartimos datos con quienes son necesarios para que funcione el juego. No vendemos datos.</p>
-<div class="scroll"><table>
-<thead><tr><th>Destinatario</th><th>Servicio</th><th>Función</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublín, Irlanda)</td><td>Firebase Analytics, Crashlytics, Remote Config, servidor de verificación de compras</td><td>Encargado del tratamiento por cuenta nuestra</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (pagos, Play Juegos, Play Integrity)</td><td>Responsable independiente de los servicios de Google Play</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob y mediación publicitaria</td><td>Encargado para anuncios no personalizados; responsable independiente para anuncios personalizados</td></tr>
-<tr><td>Socios publicitarios: AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Mostrar anuncios</td><td>Responsables independientes, en función de tu consentimiento o del interés legítimo indicado en el formulario de consentimiento</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Gestión de la correspondencia</td><td>Proveedor de correo electrónico</td></tr>
-<tr><td>Autoridades públicas</td><td>Solo cuando la ley lo exige</td><td>Responsable independiente</td></tr>
-</tbody></table></div>
-<p>La lista actualizada de socios publicitarios, con enlaces a sus políticas de privacidad, está en el formulario de consentimiento (<span class="path">Teléfono › Ajustes › Privacidad y anuncios</span>). Google explica cómo usa los datos de las apps asociadas en <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener">esta página</a>, y Firebase en su <a href="https://firebase.google.com/support/privacy" rel="noopener">página de privacidad</a>.</p>
-<p>Algunos destinatarios tratan datos fuera del Espacio Económico Europeo, sobre todo en Estados Unidos. Las transferencias se basan en la decisión de la Comisión Europea sobre el EU-US Data Privacy Framework (para empresas certificadas como Google) o en las cláusulas contractuales tipo aprobadas por la Comisión Europea. Puedes obtener una copia de estas garantías escribiéndonos.</p>
-
-<h2 class="display"><span class="n">10</span>Cuánto tiempo conservamos los datos</h2>
-<div class="scroll"><table>
-<thead><tr><th>Datos</th><th>Plazo</th></tr></thead>
-<tbody>
-<tr><td>Partida guardada y ajustes en el dispositivo</td><td>Hasta que desinstales el juego o borres los datos de la app</td></tr>
-<tr><td>Guardado en la nube de Play Juegos</td><td>Hasta que lo elimines en Google Play Juegos o nos pidas eliminarlo</td></tr>
-<tr><td>Eventos de Firebase Analytics</td><td>14 meses; después solo quedan estadísticas agregadas</td></tr>
-<tr><td>Informes de errores de Crashlytics</td><td>90 días; después Google empieza a eliminarlos</td></tr>
-<tr><td>Datos de compras</td><td>Durante el plazo exigido por la normativa fiscal y contable, normalmente 5 años desde el final del año de la compra</td></tr>
-<tr><td>Ajustes de consentimiento</td><td>Hasta que los cambies o desinstales el juego</td></tr>
-<tr><td>Correspondencia con nosotros</td><td>2 años desde el cierre del asunto</td></tr>
-<tr><td>Datos en las redes publicitarias</td><td>Según la política de privacidad de cada red</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Tus derechos</h2>
-<p>Según el RGPD, tienes derecho a:</p>
+<p>Limitamos el contenido de los anuncios a categorías adecuadas para adolescentes. Si eres madre o padre y tienes preguntas, escríbenos.</p>
+<h2 class="display"><span class="n">7</span>Destinatarios y transferencias fuera del EEE</h2>
+<p>El único destinatario de los datos del juego es Google (Google Ireland Limited y Google LLC en EE. UU.), en la medida descrita en las secciones 4 y 5. Google puede transferir datos fuera del Espacio Económico Europeo, incluido EE. UU., sobre la base de la decisión de la Comisión Europea relativa al EU-US Data Privacy Framework y de cláusulas contractuales tipo.</p>
+<p>También podemos comunicar datos a autoridades públicas cuando la ley lo exija.</p>
+<h2 class="display"><span class="n">8</span>Plazo de conservación</h2>
 <ul>
-<li><strong>acceder</strong> a tus datos y obtener una copia,</li>
-<li><strong>rectificar</strong> los datos inexactos,</li>
-<li><strong>suprimir</strong> tus datos («derecho al olvido»),</li>
-<li><strong>limitar</strong> el tratamiento,</li>
-<li>la <strong>portabilidad</strong> de los datos tratados en virtud de un contrato o del consentimiento,</li>
-<li><strong>oponerte</strong> al tratamiento basado en el interés legítimo, incluidas las estadísticas,</li>
-<li><strong>retirar tu consentimiento</strong> en cualquier momento, sin que ello afecte a la licitud del tratamiento anterior.</li>
+<li>datos del juego en tu dispositivo: hasta que reinicies el progreso, borres los datos de la aplicación o desinstales el juego,</li>
+<li>datos publicitarios: por Google según sus normas de conservación,</li>
+<li>correspondencia con nosotros: hasta resolver el asunto, como máximo 2 años.</li>
 </ul>
-<p>Lo más fácil es hacerlo desde el juego: cambia tu consentimiento en <span class="path">Teléfono › Ajustes › Privacidad y anuncios</span> y borra tu progreso del dispositivo con <span class="path">Empezar de nuevo</span> o desinstalando el juego. Para cualquier otra cosa, escribe a <a class="fill" data-fill="email" data-mail></a>. Como no conocemos tu nombre ni tu correo a través del juego, podemos pedirte tu ID de instalación, que verás en <span class="path">Teléfono › Ajustes › ID de instalación</span>, solo para encontrar tus datos.</p>
-<p>También tienes derecho a presentar una reclamación ante una autoridad de control. La nuestra es el Presidente de la Oficina polaca de Protección de Datos Personales (UODO), ul. Stawki 2, 00-193 Varsovia, Polonia, <a href="https://uodo.gov.pl/en" rel="noopener">uodo.gov.pl</a>. También puedes dirigirte a la autoridad de tu país (en España, la AEPD).</p>
-
-<h2 class="display"><span class="n">12</span>Permisos de la app</h2>
-<div class="scroll"><table>
-<thead><tr><th>Permiso</th><th>Para qué</th></tr></thead>
-<tbody>
-<tr><td>Acceso a Internet y al estado de la red</td><td>Anuncios, compras, guardado en la nube, estadísticas</td></tr>
-<tr><td>ID de publicidad (AD_ID) y permisos publicitarios de Android (Privacy Sandbox) añadidos por los SDK publicitarios</td><td>Mostrar y contabilizar anuncios</td></tr>
-<tr><td>Facturación de Google Play (BILLING)</td><td>Compras en el juego</td></tr>
-<tr><td>Vibración</td><td>Vibración en los choques (puedes desactivarla en los ajustes del juego)</td></tr>
-</tbody></table></div>
-<p>El juego no pide acceso a tu ubicación, contactos, fotos y archivos, cámara ni micrófono.</p>
-
-<h2 class="display"><span class="n">13</span>Jugadores fuera de la Unión Europea</h2>
-<p>Aplicamos las mismas normas a los jugadores de todo el mundo.</p>
-<p><strong>California y otros estados de EE. UU.</strong> con leyes de privacidad: no vendemos datos a cambio de dinero. Compartir el ID de publicidad con redes publicitarias para anuncios personalizados puede considerarse en estas leyes una «venta» o «intercambio» para publicidad conductual. Puedes excluirte en <span class="path">Teléfono › Ajustes › Privacidad y anuncios</span> o eliminando tu ID de publicidad en los ajustes de Android. Tienes derecho a acceder a tus datos, eliminarlos y corregirlos, y no recibirás un trato distinto por ejercer estos derechos.</p>
-<p><strong>Reino Unido:</strong> tienes los derechos del UK GDPR, equivalentes a los de la sección 11, y puedes reclamar ante la ICO.</p>
-<p><strong>Brasil:</strong> tratamos los datos conforme a la LGPD (Ley 13.709/2018), con bases equivalentes a las de la sección 3. Entre tus derechos están la confirmación del tratamiento, el acceso, la corrección, la anonimización o eliminación, la portabilidad, la información sobre destinatarios y la retirada del consentimiento. Puedes reclamar ante la ANPD.</p>
-
-<h2 class="display"><span class="n">14</span>Seguridad, cambios, idiomas y contacto</h2>
-<p>La partida guardada en tu dispositivo está cifrada y protegida con una suma de verificación. Las conexiones con nuestros proveedores están cifradas (HTTPS). Solo las personas autorizadas acceden a las consolas de Firebase, AdMob y Google Play, protegidas con autenticación en dos pasos.</p>
-<p>Podemos actualizar esta política, por ejemplo, al añadir una función o un socio publicitario. La versión vigente está siempre disponible en <a class="fill" data-fill="policyUrl" data-link></a> y en el juego en <span class="path">Teléfono › Ajustes › Privacidad y anuncios</span>. Te informaremos de los cambios importantes en el juego y volveremos a pedirte el consentimiento si el cambio lo requiere.</p>
-<p>Esta política está disponible en polaco, inglés, alemán, francés, español y portugués. En caso de discrepancia entre versiones, prevalece la versión polaca.</p>
-<p>Contacto: <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Tus derechos</h2>
+<p>Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento, a la portabilidad, a oponerte al tratamiento basado en el interés legítimo y a retirar tu consentimiento en cualquier momento (sin afectar al tratamiento anterior).</p>
+<p>Como los datos del juego están solo en tu dispositivo, lo más rápido es borrarlos tú mismo (sección 3). Para los datos publicitarios, usa los ajustes de consentimiento del juego, los ajustes de Android y las herramientas de Google (sección 4). También puedes escribirnos.</p>
+<p>Tienes derecho a presentar una reclamación ante una autoridad de control: en Polonia, el Presidente de la Oficina de Protección de Datos Personales (ul. Stawki 2, 00-193 Varsovia, uodo.gov.pl), o la autoridad de tu país de residencia (en España, la AEPD).</p>
+<h2 class="display"><span class="n">10</span>Permisos de la aplicación</h2>
+<p>El juego solo usa los permisos necesarios para los anuncios y el juego: acceso a internet y al estado de la red (carga de anuncios), ID de publicidad (AD_ID, añadido por el SDK de Google Mobile Ads) y vibración (efectos del juego, se puede desactivar en los ajustes). El juego nunca pide ubicación, contactos, fotos, archivos, cámara ni micrófono.</p>
+<h2 class="display"><span class="n">11</span>Jugadores fuera de la Unión Europea</h2>
+<p>Aplicamos esta política a jugadores de todo el mundo. No vendemos datos personales ni los compartimos a cambio de dinero. Los residentes de lugares como California, el Reino Unido o Brasil pueden ejercer los derechos previstos en su legislación local (p. ej., CCPA/CPRA, UK GDPR, LGPD) escribiéndonos o usando las herramientas de la sección 4. Fuera de Europa puede que no aparezca el formulario de consentimiento; en ese caso puedes desactivar la personalización de anuncios en los ajustes de Android.</p>
+<h2 class="display"><span class="n">12</span>Cambios, versiones lingüísticas y contacto</h2>
+<p>Podemos actualizar esta política, por ejemplo si añadimos nuevas funciones o servicios al juego. La versión actual está siempre en <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a> y anunciaremos los cambios importantes en el juego. La política está disponible en 6 idiomas; en caso de discrepancia, prevalece la versión polaca.</p>
+<p>Contacto: <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
+
 <article data-lang="pt" lang="pt-BR">
 <h1 class="display">Política de privacidade</h1>
-<p class="meta">Five Stars Wanted · em vigor desde <span class="fill" data-fill="effectiveDate"></span></p>
-<p class="lead">Esta política explica quais dados o jogo para celular Five Stars Wanted para Android trata, com que finalidade e quais são os seus direitos. Ela vale para o jogo inteiro, todos os bairros, modos e atualizações, e para a página do jogo no Google Play.</p>
-
-<h2 class="display"><span class="n">1</span>O essencial em resumo</h2>
+<p class="meta">Five Stars Wanted · em vigor desde <span class="date" data-date="2026-12-04">2026-12-04</span></p>
+<p class="lead">Esta política explica quais dados o jogo para celular Five Stars Wanted para Android trata, quem os trata e quais são os seus direitos.</p>
+<h2 class="display"><span class="n">1</span>O essencial em poucas palavras</h2>
 <ul class="summary">
-<li><strong>Você não cria uma conta com a gente.</strong> O jogo nunca pede seu nome, e-mail ou número de telefone. Seu progresso e suas configurações (como o idioma) ficam salvos no seu aparelho e, se você entrar no Google Play Games, também na nuvem do Google.</li>
-<li><strong>Os anúncios mantêm o jogo gratuito.</strong> Para mostrar anúncios, usamos o ID de publicidade do aparelho e informações básicas do aparelho. Só mostramos anúncios personalizados com o seu consentimento.</li>
-<li><strong>Estatísticas e relatórios de falhas</strong> nos ajudam a melhorar o jogo. Eles dizem respeito a como o jogo é jogado e como o app funciona, não a quem você é.</li>
-<li><strong>Os pagamentos são feitos pelo Google Play.</strong> Nunca vemos o número do seu cartão nem seus dados de pagamento.</li>
-<li><strong>Não vendemos seus dados</strong> e só os usamos para fazer o jogo funcionar, mostrar anúncios e melhorá-lo.</li>
-<li><strong>Você pode mudar seu consentimento a qualquer momento</strong> no jogo: <span class="path">Celular › Ajustes › Privacidade e anúncios</span>.</li>
-<li><strong>O jogo não é destinado a menores de 13 anos.</strong> Jogadores com menos de 16 anos veem apenas anúncios não personalizados.</li>
-<li><strong>Não temos acesso</strong> à sua localização GPS, contatos, fotos, câmera ou microfone.</li>
+<li><strong>Você não cria conta</strong> nem nos fornece dados. O jogo nunca pede seu nome, e-mail ou número de telefone.</li>
+<li><strong>Seu progresso e suas configurações ficam salvos só no seu dispositivo.</strong> Não temos servidores, e o jogo não nos envia dados nem estatísticas.</li>
+<li><strong>Os anúncios são exibidos pelo Google AdMob.</strong> É o único serviço externo do jogo. Anúncios personalizados só aparecem com o seu consentimento.</li>
+<li><strong>Você pode mudar seu consentimento a qualquer momento</strong> no jogo: <span class="path">Configurações › Privacidade › Privacidade e anúncios</span>.</li>
+<li><strong>O jogo não é direcionado a crianças menores de 13 anos.</strong> Jogadores com menos de 16 anos veem apenas anúncios não personalizados.</li>
+<li><strong>Não vendemos dados.</strong> O jogo não tem compras, login nem acesso à sua localização, contatos, fotos, câmera ou microfone.</li>
 </ul>
-
-<h2 class="display"><span class="n">2</span>Controlador dos dados e contato</h2>
-<p>O controlador dos dados é <span class="fill" data-fill="company"></span>, editor de Five Stars Wanted ("nós").</p>
-<p>Para assuntos de privacidade, escreva para <a class="fill" data-fill="email" data-mail></a>. Respondemos em até 30 dias e avisamos se um pedido complexo precisar de mais tempo. Esse endereço também é o canal de comunicação com o encarregado de dados para fins da LGPD. Não nomeamos um encarregado de proteção de dados separado nos termos do RGPD, pois a lei não exige isso no nosso porte.</p>
-<p>Nossos fornecedores (como o Google e as redes de publicidade) também tratam dados. Alguns atuam como operadores em nosso nome; outros, principalmente as redes de publicidade em anúncios personalizados, atuam como controladores independentes, de acordo com suas próprias políticas de privacidade (seção 9).</p>
-
-<h2 class="display"><span class="n">3</span>Quais dados tratamos e por quê</h2>
-<p>Tratamos apenas os dados necessários para o funcionamento do jogo, a publicidade, as compras e a melhoria do jogo. As bases legais decorrem do art. 6(1) do RGPD europeu e têm correspondência no art. 7 da LGPD.</p>
+<h2 class="display"><span class="n">2</span>Controlador e contato</h2>
+<p>O jogo é publicado por <strong>Krystian Szydłowski</strong> (“nós”), responsável pelo tratamento de dados no jogo.</p>
+<p>Para questões de privacidade, escreva para <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>. Respondemos em até 30 dias.</p>
+<p>Os dados relacionados a anúncios são tratados pelo Google (seção 4). Nos anúncios personalizados, o Google atua como controlador independente, segundo sua própria política de privacidade.</p>
+<h2 class="display"><span class="n">3</span>Dados salvos pelo próprio jogo</h2>
+<p>O jogo salva no seu dispositivo apenas o que precisa para funcionar. <strong>Esses dados não saem do seu celular</strong> – não temos acesso a eles.</p>
 <div class="scroll"><table>
-<thead><tr><th>Dados</th><th>Finalidade</th><th>Base legal</th><th>Origem</th></tr></thead>
+<thead><tr><th>Dados</th><th>Para quê</th></tr></thead>
 <tbody>
-<tr><td>Progresso (missões, dinheiro, carros) e configurações (idioma, controles, volume)</td><td>Salvar e carregar o jogo</td><td>Execução de contrato</td><td>O jogo, salvo no aparelho</td></tr>
-<tr><td>ID de jogador do Play Games, apelido, avatar, salvamento na nuvem, pontuações</td><td>Salvamento na nuvem, rankings, conquistas</td><td>Execução de contrato</td><td>Google Play Games, se você entrar</td></tr>
-<tr><td>ID de publicidade (AAID), endereço IP, modelo do aparelho, sistema, idioma, país aproximado</td><td>Exibir anúncios, limitar a frequência, prevenir fraude publicitária</td><td>Consentimento para anúncios personalizados; legítimo interesse para anúncios não personalizados e prevenção de fraude</td><td>Aparelho, SDKs de anúncios</td></tr>
-<tr><td>Informações sobre anúncios exibidos e assistidos</td><td>Dar recompensas, limites diários de anúncios</td><td>Execução de contrato</td><td>O jogo, SDKs de anúncios</td></tr>
-<tr><td>String de consentimento (TCF) e configurações de privacidade</td><td>Lembrar suas escolhas</td><td>Obrigação legal</td><td>Formulário de consentimento no jogo</td></tr>
-<tr><td>Faixa etária (não guardamos sua data de nascimento)</td><td>Escolher o tipo de anúncio adequado à idade</td><td>Obrigação legal</td><td>Pergunta na primeira abertura</td></tr>
-<tr><td>ID do pedido, produto, preço, moeda, status, token de compra</td><td>Entregar itens comprados, restaurar compras, contabilidade</td><td>Execução de contrato; obrigação legal para registros contábeis</td><td>Google Play</td></tr>
-<tr><td>ID de instalação do app, eventos do jogo (ex.: missão concluída, duração da sessão), modelo do aparelho, versão do jogo</td><td>Estatísticas, identificar missões difíceis demais, equilibrar a economia</td><td>Legítimo interesse – melhorar o jogo</td><td>Firebase Analytics</td></tr>
-<tr><td>Relatórios de falhas: estado do app, modelo do aparelho, sistema, rastreamento do erro</td><td>Corrigir bugs</td><td>Legítimo interesse</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Resultado da verificação de integridade do aparelho e do app</td><td>Proteção contra trapaças e versões modificadas do jogo</td><td>Legítimo interesse</td><td>Google Play Integrity</td></tr>
-<tr><td>E-mail e conteúdo da mensagem</td><td>Responder à sua solicitação</td><td>Legítimo interesse</td><td>Você, quando nos escreve</td></tr>
+<tr><td>Progresso (missões, dinheiro, carros, armas) e configurações (idioma, controles, gráficos, volume)</td><td>Salvar e carregar o jogo</td></tr>
+<tr><td>Faixa etária escolhida na primeira abertura (sem data de nascimento)</td><td>Escolher o tipo de anúncio adequado à sua idade</td></tr>
+<tr><td>Contadores de anúncios assistidos e horário do último anúncio</td><td>Recompensas e limites, para não haver anúncios demais</td></tr>
+<tr><td>ID de instalação aleatório</td><td>Funcionamento interno do jogo; nunca é enviado</td></tr>
 </tbody></table></div>
-<p>Não tratamos dados pessoais sensíveis (como saúde ou convicções), não coletamos sua localização precisa e não cruzamos os dados do jogo com outras fontes para identificar você.</p>
-<p>Não tomamos decisões sobre você baseadas unicamente em tratamento automatizado que produzam efeitos jurídicos. A escolha de anúncios pelas redes de publicidade é uma forma de perfilamento, mas só acontece com o seu consentimento, que você pode revogar.</p>
-
-<h2 class="display"><span class="n">4</span>Anúncios e consentimento</h2>
-<p>O jogo é gratuito e financiado por anúncios. Mostramos anúncios com recompensa (que você assiste se quiser, por exemplo, para dobrar a recompensa de uma missão), anúncios em tela cheia entre missões e, em versões futuras, anúncios em outdoors no mundo do jogo. Nunca mostramos anúncios no meio da ação.</p>
-<h3>Formulário de consentimento</h3>
-<p>Na primeira abertura no Espaço Econômico Europeu, no Reino Unido e na Suíça, mostramos o formulário de consentimento do Google (User Messaging Platform), que segue o IAB Transparency &amp; Consent Framework. Nele você decide se aceita anúncios personalizados e o tratamento por cada parceiro de publicidade. Você também pode recusar: o jogo funciona do mesmo jeito, com anúncios não personalizados.</p>
-<h3>Anúncios personalizados e não personalizados</h3>
+<p>Você pode apagar esses dados no jogo (<span class="path">Configurações › Privacidade › Recomeçar</span>), limpando os dados do app nas configurações do Android ou desinstalando o jogo. O Google também salva no seu dispositivo a sua escolha de consentimento (seção 4).</p>
+<h2 class="display"><span class="n">4</span>Anúncios (Google AdMob)</h2>
+<p>O jogo é financiado por anúncios: intersticiais (no máximo a cada poucos minutos, nunca durante a ação) e premiados, que você só assiste quando escolhe uma recompensa. Os anúncios são fornecidos pelo <strong>Google AdMob</strong> (Google Ireland Limited; fora da Europa, Google LLC) por meio do SDK Google Mobile Ads.</p>
+<h3>Quais dados o Google coleta</h3>
 <ul>
-<li><strong>Personalizados</strong> (só com consentimento): as redes de publicidade escolhem os anúncios com base no seu ID de publicidade e na sua atividade em diferentes apps.</li>
-<li><strong>Não personalizados</strong>: os anúncios são escolhidos pelo contexto, como país, idioma e tipo de aparelho. Mesmo assim, as redes usam identificadores para limitar a frequência, prevenir fraudes e contabilizar as exibições.</li>
+<li>o ID de publicidade do dispositivo e o ID do conjunto de apps (App Set ID),</li>
+<li>o endereço IP e a localização aproximada (país, região) obtida a partir dele,</li>
+<li>informações do dispositivo e do sistema: modelo, versão do Android, idioma, tipo de conexão,</li>
+<li>interações com anúncios: impressões, cliques, visualizações completas,</li>
+<li>dados de diagnóstico do SDK (por exemplo, falhas e desempenho).</li>
 </ul>
-<h3>Como mudar sua escolha</h3>
+<p>Finalidades: exibir e medir anúncios, limitar a repetição, detectar fraudes de publicidade e, com o seu consentimento, adaptar os anúncios aos seus interesses. Os dados são criptografados durante a transmissão.</p>
+<h3>Consentimento (Europa, Reino Unido, Suíça)</h3>
+<p>Na primeira abertura, o jogo mostra o formulário de consentimento do Google (plataforma de gestão de consentimento certificada, compatível com o TCF da IAB). Você pode:</p>
 <ul>
-<li>No jogo: <span class="path">Celular › Ajustes › Privacidade e anúncios</span> abre de novo o formulário de consentimento.</li>
-<li>No Android: em <span class="path">Configurações › Privacidade › Anúncios</span> (os nomes variam conforme o fabricante) você pode redefinir ou excluir seu ID de publicidade. Depois de excluído, as redes de publicidade não o recebem.</li>
+<li><strong>concordar</strong> – verá anúncios personalizados (base legal: consentimento, art. 6.º, n.º 1, alínea a do RGPD),</li>
+<li><strong>recusar ou escolher só algumas finalidades</strong> – verá anúncios não personalizados, escolhidos pelo contexto (por exemplo, país e idioma). Mesmo assim, o Google usa dados para contar impressões, limitar a frequência e evitar fraudes (base legal: interesse legítimo, art. 6.º, n.º 1, alínea f do RGPD).</li>
 </ul>
-<h3>Quantos anúncios mostramos</h3>
-<p>No máximo 20 anúncios com recompensa e 8 em tela cheia por dia, com intervalos entre eles. Esses contadores ficam salvos apenas no seu aparelho. A opção "Sem anúncios" remove os anúncios em tela cheia e os banners; os anúncios com recompensa continuam opcionais.</p>
-<p>Não somos responsáveis pelo conteúdo dos sites para onde os anúncios levam. Ao tocar em um anúncio, vale a política de privacidade do anunciante.</p>
-
-<h2 class="display"><span class="n">5</span>Compras no jogo e assinaturas</h2>
-<p>No jogo você pode comprar, entre outras coisas, a opção "Sem anúncios", pacotes de fichas e de carros, um passe de temporada e uma assinatura VIP. Todos os pagamentos são processados pelo Google Play de acordo com a <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a>. Não recebemos o número do cartão, dados bancários nem endereço de cobrança.</p>
-<p>O Google Play nos envia o ID do pedido, o produto, o preço, a moeda, o status do pagamento e o token de compra. Verificamos o token no nosso servidor (Google Firebase) antes de entregar os itens, para evitar fraudes. Isso também nos permite restaurar suas compras se você reinstalar o jogo.</p>
-<p>Você gerencia assinaturas no app Google Play: <span class="path">Perfil › Pagamentos e assinaturas › Assinaturas</span>. Reembolsos são tratados pelo Google Play conforme as regras dele; sobre itens do jogo, você pode escrever para a gente.</p>
-<p>O jogo não tem caixas de recompensa (loot boxes) pagas com dinheiro real.</p>
-
-<h2 class="display"><span class="n">6</span>Estatísticas, relatórios de falhas e prevenção de fraudes</h2>
-<p><strong>Firebase Analytics (Google)</strong> mostra como o jogo é jogado: quais missões são difíceis demais, onde os jogadores param, quanto duram as sessões e quais espaços de anúncio são usados. Os dados ficam ligados a um ID de instalação aleatório, não ao seu nome nem ao seu e-mail. O Google Signals e o compartilhamento de dados com o Google para fins publicitários estão desativados.</p>
-<p><strong>Firebase Crashlytics (Google)</strong> nos envia um relatório quando o jogo trava ou fecha com erro: rastreamento do erro, modelo do aparelho, versões do sistema e do jogo e o estado do app no momento da falha.</p>
-<p><strong>Firebase Remote Config (Google)</strong> nos permite ajustar parâmetros do jogo, como recompensas ou limites de anúncios, sem lançar uma nova versão. Ele usa o ID de instalação.</p>
-<p><strong>Google Play Integrity</strong> verifica se o jogo veio do Google Play e roda em um aparelho não modificado. Isso protege os jogadores honestos contra trapaceiros e nos protege contra abusos nas compras.</p>
-<p>Baseamos as estatísticas e os relatórios de falhas no nosso legítimo interesse (melhorar o jogo e sua segurança). Você pode se opor em <span class="path">Celular › Ajustes › Estatísticas do jogo</span>, o que desativa o Firebase Analytics no seu aparelho. Os relatórios de falhas continuam ativos, porque sem eles não conseguimos corrigir bugs, mas você também pode se opor a eles escrevendo para a gente.</p>
-
-<h2 class="display"><span class="n">7</span>Google Play Games, salvamento na nuvem, rankings e compartilhamento</h2>
-<p>Entrar no <strong>Google Play Games</strong> é opcional. Se você entrar, recebemos seu ID de jogador, apelido e avatar. Usamos esses dados para o salvamento na nuvem (para levar seu progresso para um celular novo), conquistas e rankings de corridas. Outros jogadores veem seu apelido e sua pontuação nos rankings. A visibilidade do seu perfil é controlada no app Google Play Games.</p>
-<p>Sem entrar, seu progresso fica salvo apenas no seu aparelho e é perdido ao desinstalar o jogo.</p>
-<p>Você compartilha fotos e clipes da galeria do celular do jogo pelo menu padrão de compartilhamento do Android. Os arquivos vão para onde você enviar. Nós não os recebemos.</p>
-<p>O jogo não tem chat nem comunicação entre jogadores.</p>
-
-<h2 class="display"><span class="n">8</span>Crianças e idade dos jogadores</h2>
-<p>Five Stars Wanted é um jogo de ação com violência de desenho animado, destinado a jogadores a partir de 13 anos e classificado como 12+ no Google Play. Ele não é dirigido a crianças e não faz parte do programa Google Play para famílias.</p>
-<p>Na primeira abertura, perguntamos sua faixa etária. No aparelho guardamos apenas o resultado, não a sua data de nascimento.</p>
+<p>Você pode mudar ou retirar sua escolha a qualquer momento: <span class="path">Configurações › Privacidade › Privacidade e anúncios</span>. A lista de parceiros de tecnologia de publicidade do Google está disponível no formulário de consentimento.</p>
+<h3>Suas ferramentas no Android e no Google</h3>
+<p>Nas configurações do Android (<span class="path">Configurações › Google › Anúncios</span> ou <span class="path">Privacidade › Anúncios</span>) você pode redefinir ou excluir seu ID de publicidade. A personalização de anúncios do Google é gerenciada na <a href="https://myadcenter.google.com/">Minha Central de Anúncios</a>. Saiba mais sobre como o Google usa dados de apps parceiros: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2 class="display"><span class="n">5</span>Google Play</h2>
+<p>Você baixa e atualiza o jogo pelo Google Play. O jogo pode verificar no Google Play se há uma versão mais recente e oferecer a atualização – isso é feito inteiramente pelo app Play Store. O Google trata dados para isso conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<p>No Play Console, o Google Play nos fornece apenas estatísticas agregadas (por exemplo, número de instalações, avaliações) e relatórios de falhas anônimos, se você tiver ativado o compartilhamento de dados de diagnóstico no Android. Eles não permitem identificar você.</p>
+<h2 class="display"><span class="n">6</span>Crianças e idade dos jogadores</h2>
+<p>O jogo é destinado a jogadores a partir de 13 anos. Na primeira abertura, perguntamos sua faixa etária antes de iniciar os anúncios:</p>
 <ul>
-<li><strong>16 anos ou mais:</strong> você pode aceitar anúncios personalizados no formulário de consentimento.</li>
-<li><strong>13 a 15 anos:</strong> conforme o art. 8 do RGPD e o limite de 16 anos que se aplica a nós, não pedimos consentimento para anúncios personalizados. Marcamos as solicitações de anúncios como "abaixo da idade de consentimento", então você vê apenas anúncios não personalizados. Para usuários no Brasil, aplicamos a mesma regra, em linha com o art. 14 da LGPD sobre o melhor interesse de crianças e adolescentes.</li>
-<li><strong>Menos de 13 anos:</strong> informamos que o jogo não é destinado a essa faixa etária. Se mesmo assim ele for usado, marcamos as solicitações como "direcionadas a crianças", mostramos apenas anúncios não personalizados adequados para crianças e desativamos as estatísticas do jogo.</li>
+<li><strong>menos de 13 anos</strong> – as solicitações de anúncios são marcadas como direcionadas a crianças; anúncios apenas não personalizados e adequados para crianças,</li>
+<li><strong>13–15 anos</strong> – as solicitações são marcadas como de usuário abaixo da idade de consentimento; anúncios apenas não personalizados,</li>
+<li><strong>16 anos ou mais</strong> – anúncios conforme sua escolha no formulário de consentimento.</li>
 </ul>
-<p>Se você é pai, mãe ou responsável e acredita que seu filho nos forneceu dados, escreva para a gente e vamos excluí-los.</p>
-
-<h2 class="display"><span class="n">9</span>Destinatários e transferências internacionais</h2>
-<p>Só compartilhamos dados com quem é necessário para o funcionamento do jogo. Não vendemos dados.</p>
-<div class="scroll"><table>
-<thead><tr><th>Destinatário</th><th>Serviço</th><th>Papel</th></tr></thead>
-<tbody>
-<tr><td>Google Ireland Limited (Dublin, Irlanda)</td><td>Firebase Analytics, Crashlytics, Remote Config, servidor de verificação de compras</td><td>Operador em nosso nome</td></tr>
-<tr><td>Google Ireland Limited</td><td>Google Play (pagamentos, Play Games, Play Integrity)</td><td>Controlador independente dos serviços Google Play</td></tr>
-<tr><td>Google Ireland Limited</td><td>AdMob e mediação de anúncios</td><td>Operador para anúncios não personalizados; controlador independente para anúncios personalizados</td></tr>
-<tr><td>Parceiros de publicidade: AppLovin, Unity Technologies (Unity Ads, ironSource), Meta Platforms Ireland (Audience Network), Mintegral, Liftoff</td><td>Exibição de anúncios</td><td>Controladores independentes, com base no seu consentimento ou no legítimo interesse informado no formulário de consentimento</td></tr>
-<tr><td>Google Ireland Limited (Gmail)</td><td>Atendimento de mensagens</td><td>Provedor de e-mail</td></tr>
-<tr><td>Autoridades públicas</td><td>Somente quando a lei exigir</td><td>Controlador independente</td></tr>
-</tbody></table></div>
-<p>A lista atualizada de parceiros de publicidade, com links para suas políticas de privacidade, está no formulário de consentimento (<span class="path">Celular › Ajustes › Privacidade e anúncios</span>). O Google explica como usa os dados de apps parceiros <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" rel="noopener">nesta página</a>, e o Firebase na sua <a href="https://firebase.google.com/support/privacy" rel="noopener">página de privacidade</a>.</p>
-<p>Alguns destinatários tratam dados fora do Espaço Econômico Europeu e do Brasil, principalmente nos Estados Unidos. As transferências se baseiam na decisão da Comissão Europeia sobre o EU-US Data Privacy Framework (para empresas certificadas, como o Google) ou em cláusulas contratuais padrão aprovadas pela Comissão Europeia, e, para dados de usuários no Brasil, nas hipóteses do art. 33 da LGPD, incluindo cláusulas contratuais padrão. Você pode solicitar uma cópia dessas garantias escrevendo para a gente.</p>
-
-<h2 class="display"><span class="n">10</span>Por quanto tempo guardamos os dados</h2>
-<div class="scroll"><table>
-<thead><tr><th>Dados</th><th>Prazo</th></tr></thead>
-<tbody>
-<tr><td>Jogo salvo e configurações no aparelho</td><td>Até você desinstalar o jogo ou limpar os dados do app</td></tr>
-<tr><td>Salvamento na nuvem do Play Games</td><td>Até você excluí-lo no Google Play Games ou nos pedir a exclusão</td></tr>
-<tr><td>Eventos do Firebase Analytics</td><td>14 meses; depois ficam só estatísticas agregadas</td></tr>
-<tr><td>Relatórios de falhas do Crashlytics</td><td>90 dias; depois o Google começa a excluí-los</td></tr>
-<tr><td>Dados de compras</td><td>Pelo prazo exigido pelas leis fiscais e contábeis, normalmente 5 anos a partir do fim do ano da compra</td></tr>
-<tr><td>Configurações de consentimento</td><td>Até você alterá-las ou desinstalar o jogo</td></tr>
-<tr><td>Mensagens trocadas com a gente</td><td>2 anos após o encerramento do assunto</td></tr>
-<tr><td>Dados nas redes de publicidade</td><td>Conforme a política de privacidade de cada rede</td></tr>
-</tbody></table></div>
-
-<h2 class="display"><span class="n">11</span>Seus direitos</h2>
-<p>Pelo RGPD, você tem direito a:</p>
+<p>Limitamos o conteúdo dos anúncios a categorias adequadas para adolescentes. Se você é pai, mãe ou responsável e tem dúvidas, escreva para nós.</p>
+<h2 class="display"><span class="n">7</span>Destinatários e transferências para fora do EEE</h2>
+<p>O único destinatário dos dados do jogo é o Google (Google Ireland Limited e Google LLC, nos EUA), na medida descrita nas seções 4 e 5. O Google pode transferir dados para fora do Espaço Econômico Europeu, inclusive para os EUA, com base na decisão da Comissão Europeia sobre o EU-US Data Privacy Framework e em cláusulas contratuais padrão.</p>
+<p>Também podemos compartilhar dados com autoridades públicas quando a lei exigir.</p>
+<h2 class="display"><span class="n">8</span>Por quanto tempo guardamos os dados</h2>
 <ul>
-<li><strong>acessar</strong> seus dados e receber uma cópia,</li>
-<li><strong>corrigir</strong> dados incorretos,</li>
-<li><strong>excluir</strong> seus dados ("direito ao esquecimento"),</li>
-<li><strong>limitar</strong> o tratamento,</li>
-<li><strong>portabilidade</strong> dos dados tratados com base em contrato ou consentimento,</li>
-<li><strong>se opor</strong> ao tratamento baseado em legítimo interesse, inclusive estatísticas,</li>
-<li><strong>revogar o consentimento</strong> a qualquer momento, sem afetar a legalidade do tratamento feito antes da revogação.</li>
+<li>dados do jogo no seu dispositivo – até você reiniciar o progresso, limpar os dados do app ou desinstalar o jogo,</li>
+<li>dados de publicidade – pelo Google, conforme suas regras de retenção,</li>
+<li>correspondência conosco – até a solução do assunto, no máximo 2 anos.</li>
 </ul>
-<p>O jeito mais fácil é pelo próprio jogo: mude seu consentimento em <span class="path">Celular › Ajustes › Privacidade e anúncios</span> e apague seu progresso no aparelho com <span class="path">Recomeçar</span> ou desinstalando o jogo. Para qualquer outra coisa, escreva para <a class="fill" data-fill="email" data-mail></a>. Como não sabemos seu nome nem seu e-mail pelo jogo, podemos pedir seu ID de instalação, que aparece em <span class="path">Celular › Ajustes › ID de instalação</span>, apenas para encontrar seus dados.</p>
-<p>Você também pode apresentar reclamação a uma autoridade de controle. A nossa é o Presidente do Escritório Polonês de Proteção de Dados Pessoais (UODO), ul. Stawki 2, 00-193 Varsóvia, Polônia, <a href="https://uodo.gov.pl/en" rel="noopener">uodo.gov.pl</a>. Você também pode procurar a autoridade do seu país (no Brasil, a ANPD; em Portugal, a CNPD).</p>
-
-<h2 class="display"><span class="n">12</span>Permissões do app</h2>
-<div class="scroll"><table>
-<thead><tr><th>Permissão</th><th>Para quê</th></tr></thead>
-<tbody>
-<tr><td>Acesso à internet e ao estado da rede</td><td>Anúncios, compras, salvamento na nuvem, estatísticas</td></tr>
-<tr><td>ID de publicidade (AD_ID) e permissões de publicidade do Android (Privacy Sandbox) adicionadas pelos SDKs de anúncios</td><td>Exibir e contabilizar anúncios</td></tr>
-<tr><td>Faturamento do Google Play (BILLING)</td><td>Compras no jogo</td></tr>
-<tr><td>Vibração</td><td>Vibração nas batidas (pode ser desligada nos ajustes do jogo)</td></tr>
-</tbody></table></div>
-<p>O jogo não pede acesso à sua localização, contatos, fotos e arquivos, câmera ou microfone.</p>
-
-<h2 class="display"><span class="n">13</span>Jogadores fora da União Europeia</h2>
-<p>Aplicamos as mesmas regras a jogadores do mundo todo.</p>
-<p><strong>Brasil:</strong> tratamos os dados de acordo com a LGPD (Lei 13.709/2018), com bases legais equivalentes às da seção 3. Você tem direito à confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, eliminação dos dados tratados com consentimento, informação sobre com quem compartilhamos os dados, informação sobre a possibilidade de não consentir e revogação do consentimento. Você pode apresentar reclamação à ANPD.</p>
-<p><strong>Califórnia e outros estados dos EUA</strong> com leis de privacidade: não vendemos dados por dinheiro. Compartilhar o ID de publicidade com redes de publicidade para anúncios personalizados pode ser considerado "venda" ou "compartilhamento" para publicidade comportamental nessas leis. Você pode recusar em <span class="path">Celular › Ajustes › Privacidade e anúncios</span> ou excluindo seu ID de publicidade nas configurações do Android. Você tem direito a acessar, excluir e corrigir seus dados, sem tratamento diferente por exercer esses direitos.</p>
-<p><strong>Reino Unido:</strong> você tem os direitos do UK GDPR, equivalentes aos da seção 11, e pode reclamar ao ICO.</p>
-
-<h2 class="display"><span class="n">14</span>Segurança, alterações, idiomas e contato</h2>
-<p>O jogo salvo no seu aparelho é criptografado e protegido por uma soma de verificação. As conexões com nossos fornecedores são criptografadas (HTTPS). Só pessoas autorizadas acessam os consoles do Firebase, AdMob e Google Play, protegidos por autenticação em dois fatores.</p>
-<p>Podemos atualizar esta política, por exemplo, ao adicionar um recurso ou um parceiro de publicidade. A versão atual está sempre disponível em <a class="fill" data-fill="policyUrl" data-link></a> e no jogo em <span class="path">Celular › Ajustes › Privacidade e anúncios</span>. Vamos avisar no jogo sobre mudanças importantes e pedir seu consentimento novamente se a mudança exigir.</p>
-<p>Esta política está disponível em polonês, inglês, alemão, francês, espanhol e português. Em caso de divergência entre as versões, prevalece a versão polonesa.</p>
-<p>Contato: <a class="fill" data-fill="email" data-mail></a>, <span class="fill" data-fill="company"></span>.</p>
+<h2 class="display"><span class="n">9</span>Seus direitos</h2>
+<p>Você tem direito de acessar, corrigir e excluir seus dados, de limitar o tratamento, à portabilidade, de se opor ao tratamento baseado em interesse legítimo e de retirar o consentimento a qualquer momento (sem afetar o tratamento anterior).</p>
+<p>Como os dados do jogo ficam só no seu dispositivo, o jeito mais rápido é apagá-los você mesmo (seção 3). Para dados de publicidade, use as configurações de consentimento do jogo, as configurações do Android e as ferramentas do Google (seção 4). Você também pode escrever para nós.</p>
+<p>Você tem direito de apresentar reclamação a uma autoridade de controle – na Polônia, o Presidente do Escritório de Proteção de Dados Pessoais (ul. Stawki 2, 00-193 Varsóvia, uodo.gov.pl) – ou à autoridade do seu país de residência (no Brasil, a ANPD).</p>
+<h2 class="display"><span class="n">10</span>Permissões do app</h2>
+<p>O jogo usa apenas as permissões necessárias para os anúncios e o jogo: acesso à internet e ao estado da rede (carregamento de anúncios), ID de publicidade (AD_ID, adicionado pelo SDK Google Mobile Ads) e vibração (efeitos do jogo, pode ser desativada nas configurações). O jogo nunca pede localização, contatos, fotos, arquivos, câmera ou microfone.</p>
+<h2 class="display"><span class="n">11</span>Jogadores fora da União Europeia</h2>
+<p>Aplicamos esta política a jogadores do mundo todo. Não vendemos dados pessoais nem os compartilhamos em troca de pagamento. Residentes de lugares como a Califórnia, o Reino Unido e o Brasil podem exercer os direitos previstos na legislação local (por exemplo, CCPA/CPRA, UK GDPR, LGPD) escrevendo para nós ou usando as ferramentas da seção 4. Fora da Europa, o formulário de consentimento pode não aparecer – nesse caso, você pode desativar a personalização de anúncios nas configurações do Android.</p>
+<h2 class="display"><span class="n">12</span>Alterações, idiomas e contato</h2>
+<p>Podemos atualizar esta política, por exemplo, quando adicionarmos novos recursos ou serviços ao jogo. A versão atual está sempre em <a href="https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html">kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html</a>, e avisaremos sobre mudanças importantes no jogo. A política está disponível em 6 idiomas; em caso de divergência, prevalece a versão em polonês.</p>
+<p>Contato: <strong>Krystian Szydłowski</strong>, <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a>.</p>
 </article>
 </main>
 <footer>
   <noscript><p>Enable JavaScript to switch languages. · Włącz JavaScript, aby zmienić język.</p></noscript>
-  <p>© Five Stars Wanted</p>
+  <p>© 2026 Krystian Szydłowski · Five Stars Wanted · <a href="mailto:krystian.szydlowski@gmail.com">krystian.szydlowski@gmail.com</a></p>
 </footer>
 <script>
-/* =====================================================================
-   UZUPEŁNIJ TUTAJ – dane trafią do wszystkich 6 wersji językowych.
-   Pola zaczynające się od „[” są podświetlone na stronie, dopóki ich nie zmienisz.
-   ===================================================================== */
-const CONFIG = {
-  company: "Krystian Szydłowski",
-  email: "krystian.szydlowski@gmail.com",
-  policyUrl: "https://kochi1988.github.io/FiveStarWanted/FiveStarsWanted_polityka_prywatnosci.html",
-  effectiveDate: "2026-12-01"          // data tej wersji polityki – format dopasuje się do języka
-};
-/* ===================================================================== */
-
 (function () {
-  const SUPPORTED = ["pl", "en", "de", "fr", "es", "pt"];
-  const HTML_LANG = { pl: "pl", en: "en", de: "de", fr: "fr", es: "es", pt: "pt-BR" };
-  const TITLES = {
-    pl: "Polityka prywatności", en: "Privacy Policy", de: "Datenschutzerklärung",
-    fr: "Politique de confidentialité", es: "Política de privacidad", pt: "Política de privacidade"
-  };
-  const STORE_KEY = "fsw-privacy-lang";
-  const root = document.documentElement;
-
-  function norm(code) {
-    if (!code) return null;
-    const c = String(code).toLowerCase().slice(0, 2);
-    return SUPPORTED.indexOf(c) >= 0 ? c : null;
-  }
-
-  function initialLanguage() {
-    const fromQuery = norm(new URLSearchParams(location.search).get("lang"));
-    if (fromQuery) return fromQuery;
-    const fromHash = norm(location.hash.replace("#", ""));
-    if (fromHash) return fromHash;
-    try { const saved = norm(localStorage.getItem(STORE_KEY)); if (saved) return saved; } catch (e) { /* brak dostępu do pamięci */ }
-    const prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
-    for (const p of prefs) { const c = norm(p); if (c) return c; }
+  var SUPPORTED = ["pl", "en", "de", "fr", "es", "pt"];
+  var HTML_LANG = { pl: "pl", en: "en", de: "de", fr: "fr", es: "es", pt: "pt-BR" };
+  var TITLES = { pl: "Polityka prywatności", en: "Privacy Policy", de: "Datenschutzerklärung",
+    fr: "Politique de confidentialité", es: "Política de privacidad", pt: "Política de privacidade" };
+  var STORE_KEY = "fsw-privacy-lang";
+  function norm(c) { if (!c) return null; c = String(c).toLowerCase().slice(0, 2); return SUPPORTED.indexOf(c) >= 0 ? c : null; }
+  function initial() {
+    var q = norm(new URLSearchParams(location.search).get("lang")); if (q) return q;
+    var h = norm(location.hash.replace("#", "")); if (h) return h;
+    try { var s = norm(localStorage.getItem(STORE_KEY)); if (s) return s; } catch (e) {}
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (var i = 0; i < prefs.length; i++) { var c = norm(prefs[i]); if (c) return c; }
     return "en";
   }
-
-  function fillPlaceholders(lang) {
-    document.querySelectorAll("[data-fill]").forEach(function (el) {
-      const key = el.getAttribute("data-fill");
-      let value = CONFIG[key] != null ? String(CONFIG[key]) : "";
-      const placeholder = value.trim().charAt(0) === "[" || value.trim() === "";
-      el.classList.toggle("empty", placeholder);
-
-      if (key === "effectiveDate" && /^\d{4}-\d{2}-\d{2}$/.test(value)) {
-        const d = new Date(value + "T12:00:00");
-        try { value = new Intl.DateTimeFormat(HTML_LANG[lang], { dateStyle: "long" }).format(d); } catch (e) { /* zostaje ISO */ }
-      }
-
-      if (el.hasAttribute("data-mail")) {
-        el.textContent = value;
-        if (placeholder) el.removeAttribute("href"); else el.setAttribute("href", "mailto:" + value);
-      } else if (el.hasAttribute("data-link")) {
-        el.textContent = value.replace(/^https?:\/\//, "");
-        if (placeholder) el.removeAttribute("href"); else el.setAttribute("href", value);
-      } else {
-        el.textContent = value;
-      }
-    });
-  }
-
-  function setLanguage(lang, remember) {
-    document.querySelectorAll("article[data-lang]").forEach(function (a) {
-      a.classList.toggle("on", a.getAttribute("data-lang") === lang);
-    });
-    document.querySelectorAll(".langs button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-set") === lang ? "true" : "false");
-    });
-    root.setAttribute("lang", HTML_LANG[lang]);
+  function setLang(lang, remember) {
+    document.querySelectorAll("article[data-lang]").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-lang") === lang); });
+    document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-set") === lang ? "true" : "false"); });
+    document.documentElement.setAttribute("lang", HTML_LANG[lang]);
     document.title = "Five Stars Wanted – " + TITLES[lang];
-    fillPlaceholders(lang);
+    document.querySelectorAll("article.on .date").forEach(function (el) {
+      try { el.textContent = new Intl.DateTimeFormat(HTML_LANG[lang], { dateStyle: "long" }).format(new Date(el.getAttribute("data-date") + "T12:00:00")); } catch (e) {}
+    });
     if (remember) {
-      try { localStorage.setItem(STORE_KEY, lang); } catch (e) { /* brak dostępu do pamięci */ }
-      try {
-        const url = new URL(location.href);
-        url.searchParams.set("lang", lang);
-        url.hash = "";
-        history.replaceState(null, "", url.toString());
-      } catch (e) { /* adres bez zmian */ }
+      try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+      try { var u = new URL(location.href); u.searchParams.set("lang", lang); u.hash = ""; history.replaceState(null, "", u.toString()); } catch (e) {}
     }
   }
-
   document.querySelectorAll(".langs button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      setLanguage(b.getAttribute("data-set"), true);
-      window.scrollTo(0, 0);
-    });
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-set"), true); window.scrollTo(0, 0); });
   });
-
-  setLanguage(initialLanguage(), false);
+  setLang(initial(), false);
 })();
 </script>
 </body>
